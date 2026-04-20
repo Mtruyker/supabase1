@@ -1,0 +1,201 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="Хранилище ServiceBitDBModelContainer" CdmEntityContainer="ServiceBitDBEntities">
+    <EntitySetMapping Name="sysdiagrams">
+      <EntityTypeMapping TypeName="ServiceBitDBModel.sysdiagrams">
+        <MappingFragment StoreEntitySet="sysdiagrams">
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="principal_id" ColumnName="principal_id" />
+          <ScalarProperty Name="diagram_id" ColumnName="diagram_id" />
+          <ScalarProperty Name="version" ColumnName="version" />
+          <ScalarProperty Name="definition" ColumnName="definition" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ДвиженияТоваров">
+      <EntityTypeMapping TypeName="ServiceBitDBModel.ДвиженияТоваров">
+        <MappingFragment StoreEntitySet="ДвиженияТоваров">
+          <ScalarProperty Name="ID_Движения" ColumnName="ID_Движения" />
+          <ScalarProperty Name="ДатаДвижения" ColumnName="ДатаДвижения" />
+          <ScalarProperty Name="ТипДвижения" ColumnName="ТипДвижения" />
+          <ScalarProperty Name="ID_Запчасти" ColumnName="ID_Запчасти" />
+          <ScalarProperty Name="Количество" ColumnName="Количество" />
+          <ScalarProperty Name="ID_ЗоныОткуда" ColumnName="ID_ЗоныОткуда" />
+          <ScalarProperty Name="ID_ЗоныКуда" ColumnName="ID_ЗоныКуда" />
+          <ScalarProperty Name="ID_Документа" ColumnName="ID_Документа" />
+          <ScalarProperty Name="Комментарий" ColumnName="Комментарий" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Документы">
+      <EntityTypeMapping TypeName="ServiceBitDBModel.Документы">
+        <MappingFragment StoreEntitySet="Документы">
+          <ScalarProperty Name="ID_Документа" ColumnName="ID_Документа" />
+          <ScalarProperty Name="НомерДокумента" ColumnName="НомерДокумента" />
+          <ScalarProperty Name="ДатаСоздания" ColumnName="ДатаСоздания" />
+          <ScalarProperty Name="ID_ТипаДокумента" ColumnName="ID_ТипаДокумента" />
+          <ScalarProperty Name="ID_Клиента" ColumnName="ID_Клиента" />
+          <ScalarProperty Name="СуммаДокумента" ColumnName="СуммаДокумента" />
+          <ScalarProperty Name="Комментарий" ColumnName="Комментарий" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Заказы">
+      <EntityTypeMapping TypeName="ServiceBitDBModel.Заказы">
+        <MappingFragment StoreEntitySet="Заказы">
+          <ScalarProperty Name="ID_Заказа" ColumnName="ID_Заказа" />
+          <ScalarProperty Name="НомерЗаказа" ColumnName="НомерЗаказа" />
+          <ScalarProperty Name="ДатаСоздания" ColumnName="ДатаСоздания" />
+          <ScalarProperty Name="ID_Клиента" ColumnName="ID_Клиента" />
+          <ScalarProperty Name="ID_ТипаЗаказа" ColumnName="ID_ТипаЗаказа" />
+          <ScalarProperty Name="ID_ТекущегоЭтапа" ColumnName="ID_ТекущегоЭтапа" />
+          <ScalarProperty Name="ID_ДокументаОснования" ColumnName="ID_ДокументаОснования" />
+          <ScalarProperty Name="ОбщаяСумма" ColumnName="ОбщаяСумма" />
+          <ScalarProperty Name="Примечание" ColumnName="Примечание" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ЗоныСклада">
+      <EntityTypeMapping TypeName="ServiceBitDBModel.ЗоныСклада">
+        <MappingFragment StoreEntitySet="ЗоныСклада">
+          <ScalarProperty Name="ID_Зоны" ColumnName="ID_Зоны" />
+          <ScalarProperty Name="Наименование" ColumnName="Наименование" />
+          <ScalarProperty Name="Описание" ColumnName="Описание" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ИсторияЗаказов">
+      <EntityTypeMapping TypeName="ServiceBitDBModel.ИсторияЗаказов">
+        <MappingFragment StoreEntitySet="ИсторияЗаказов">
+          <ScalarProperty Name="ID_Записи" ColumnName="ID_Записи" />
+          <ScalarProperty Name="ID_Заказа" ColumnName="ID_Заказа" />
+          <ScalarProperty Name="ID_Этапа" ColumnName="ID_Этапа" />
+          <ScalarProperty Name="ДатаСменыЭтапа" ColumnName="ДатаСменыЭтапа" />
+          <ScalarProperty Name="Пользователь" ColumnName="Пользователь" />
+          <ScalarProperty Name="Комментарий" ColumnName="Комментарий" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Клиенты">
+      <EntityTypeMapping TypeName="ServiceBitDBModel.Клиенты">
+        <MappingFragment StoreEntitySet="Клиенты">
+          <ScalarProperty Name="ID_Клиента" ColumnName="ID_Клиента" />
+          <ScalarProperty Name="НаименованиеОрганизации" ColumnName="НаименованиеОрганизации" />
+          <ScalarProperty Name="ФИО" ColumnName="ФИО" />
+          <ScalarProperty Name="Телефон" ColumnName="Телефон" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="Адрес" ColumnName="Адрес" />
+          <ScalarProperty Name="ID_ТипаКлиента" ColumnName="ID_ТипаКлиента" />
+          <ScalarProperty Name="ID_Статуса" ColumnName="ID_Статуса" />
+          <ScalarProperty Name="ДатаРегистрации" ColumnName="ДатаРегистрации" />
+          <ScalarProperty Name="Комментарий" ColumnName="Комментарий" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Номенклатура">
+      <EntityTypeMapping TypeName="ServiceBitDBModel.Номенклатура">
+        <MappingFragment StoreEntitySet="Номенклатура">
+          <ScalarProperty Name="ID_Запчасти" ColumnName="ID_Запчасти" />
+          <ScalarProperty Name="Артикул" ColumnName="Артикул" />
+          <ScalarProperty Name="Наименование" ColumnName="Наименование" />
+          <ScalarProperty Name="ЕдиницаИзмерения" ColumnName="ЕдиницаИзмерения" />
+          <ScalarProperty Name="ЦенаЗакупочная" ColumnName="ЦенаЗакупочная" />
+          <ScalarProperty Name="ЦенаРозничная" ColumnName="ЦенаРозничная" />
+          <ScalarProperty Name="МинимальныйОстаток" ColumnName="МинимальныйОстаток" />
+          <ScalarProperty Name="ID_Поставщика" ColumnName="ID_Поставщика" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Остатки">
+      <EntityTypeMapping TypeName="ServiceBitDBModel.Остатки">
+        <MappingFragment StoreEntitySet="Остатки">
+          <ScalarProperty Name="ID_Остатка" ColumnName="ID_Остатка" />
+          <ScalarProperty Name="ID_Запчасти" ColumnName="ID_Запчасти" />
+          <ScalarProperty Name="ID_Зоны" ColumnName="ID_Зоны" />
+          <ScalarProperty Name="КоличествоНаличии" ColumnName="КоличествоНаличии" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Поставщики">
+      <EntityTypeMapping TypeName="ServiceBitDBModel.Поставщики">
+        <MappingFragment StoreEntitySet="Поставщики">
+          <ScalarProperty Name="ID_Поставщика" ColumnName="ID_Поставщика" />
+          <ScalarProperty Name="Наименование" ColumnName="Наименование" />
+          <ScalarProperty Name="ИНН" ColumnName="ИНН" />
+          <ScalarProperty Name="КонтактноеЛицо" ColumnName="КонтактноеЛицо" />
+          <ScalarProperty Name="Телефон" ColumnName="Телефон" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="Адрес" ColumnName="Адрес" />
+          <ScalarProperty Name="УсловияПоставки" ColumnName="УсловияПоставки" />
+          <ScalarProperty Name="УсловияХранения" ColumnName="УсловияХранения" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Резервы">
+      <EntityTypeMapping TypeName="ServiceBitDBModel.Резервы">
+        <MappingFragment StoreEntitySet="Резервы">
+          <ScalarProperty Name="ID_Резерва" ColumnName="ID_Резерва" />
+          <ScalarProperty Name="ID_Заказа" ColumnName="ID_Заказа" />
+          <ScalarProperty Name="ID_Запчасти" ColumnName="ID_Запчасти" />
+          <ScalarProperty Name="КоличествоРезерв" ColumnName="КоличествоРезерв" />
+          <ScalarProperty Name="ID_Зоны" ColumnName="ID_Зоны" />
+          <ScalarProperty Name="ДатаРезерва" ColumnName="ДатаРезерва" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="СоставЗаказа">
+      <EntityTypeMapping TypeName="ServiceBitDBModel.СоставЗаказа">
+        <MappingFragment StoreEntitySet="СоставЗаказа">
+          <ScalarProperty Name="ID_Состава" ColumnName="ID_Состава" />
+          <ScalarProperty Name="ID_Заказа" ColumnName="ID_Заказа" />
+          <ScalarProperty Name="ID_Запчасти" ColumnName="ID_Запчасти" />
+          <ScalarProperty Name="Количество" ColumnName="Количество" />
+          <ScalarProperty Name="ЦенаФиксация" ColumnName="ЦенаФиксация" />
+          <ScalarProperty Name="Сумма" ColumnName="Сумма" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="СтатусыКлиентов">
+      <EntityTypeMapping TypeName="ServiceBitDBModel.СтатусыКлиентов">
+        <MappingFragment StoreEntitySet="СтатусыКлиентов">
+          <ScalarProperty Name="ID_Статуса" ColumnName="ID_Статуса" />
+          <ScalarProperty Name="Наименование" ColumnName="Наименование" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ТипыДокументов">
+      <EntityTypeMapping TypeName="ServiceBitDBModel.ТипыДокументов">
+        <MappingFragment StoreEntitySet="ТипыДокументов">
+          <ScalarProperty Name="ID_ТипаДокумента" ColumnName="ID_ТипаДокумента" />
+          <ScalarProperty Name="Наименование" ColumnName="Наименование" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ТипыЗаказов">
+      <EntityTypeMapping TypeName="ServiceBitDBModel.ТипыЗаказов">
+        <MappingFragment StoreEntitySet="ТипыЗаказов">
+          <ScalarProperty Name="ID_ТипаЗаказа" ColumnName="ID_ТипаЗаказа" />
+          <ScalarProperty Name="Наименование" ColumnName="Наименование" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ТипыКлиентов">
+      <EntityTypeMapping TypeName="ServiceBitDBModel.ТипыКлиентов">
+        <MappingFragment StoreEntitySet="ТипыКлиентов">
+          <ScalarProperty Name="ID_ТипаКлиента" ColumnName="ID_ТипаКлиента" />
+          <ScalarProperty Name="Наименование" ColumnName="Наименование" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="ЭтапыЗаказа">
+      <EntityTypeMapping TypeName="ServiceBitDBModel.ЭтапыЗаказа">
+        <MappingFragment StoreEntitySet="ЭтапыЗаказа">
+          <ScalarProperty Name="ID_Этапа" ColumnName="ID_Этапа" />
+          <ScalarProperty Name="Наименование" ColumnName="Наименование" />
+          <ScalarProperty Name="ПорядковыйНомер" ColumnName="ПорядковыйНомер" />
+          <ScalarProperty Name="Описание" ColumnName="Описание" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

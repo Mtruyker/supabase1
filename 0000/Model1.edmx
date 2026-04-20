@@ -1,0 +1,1390 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+      <Schema Namespace="Хранилище ServiceBitDBModel" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="sysdiagrams">
+          <Key>
+            <PropertyRef Name="diagram_id" />
+          </Key>
+          <Property Name="name" Type="nvarchar" MaxLength="128" Nullable="false" />
+          <Property Name="principal_id" Type="int" Nullable="false" />
+          <Property Name="diagram_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="version" Type="int" />
+          <Property Name="definition" Type="varbinary(max)" />
+        </EntityType>
+        <EntityType Name="ДвиженияТоваров">
+          <Key>
+            <PropertyRef Name="ID_Движения" />
+          </Key>
+          <Property Name="ID_Движения" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="ДатаДвижения" Type="datetime" />
+          <Property Name="ТипДвижения" Type="nvarchar" MaxLength="20" />
+          <Property Name="ID_Запчасти" Type="int" Nullable="false" />
+          <Property Name="Количество" Type="int" Nullable="false" />
+          <Property Name="ID_ЗоныОткуда" Type="int" />
+          <Property Name="ID_ЗоныКуда" Type="int" />
+          <Property Name="ID_Документа" Type="int" />
+          <Property Name="Комментарий" Type="nvarchar(max)" />
+        </EntityType>
+        <EntityType Name="Документы">
+          <Key>
+            <PropertyRef Name="ID_Документа" />
+          </Key>
+          <Property Name="ID_Документа" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="НомерДокумента" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="ДатаСоздания" Type="datetime" />
+          <Property Name="ID_ТипаДокумента" Type="int" Nullable="false" />
+          <Property Name="ID_Клиента" Type="int" Nullable="false" />
+          <Property Name="СуммаДокумента" Type="decimal" Precision="10" Scale="2" />
+          <Property Name="Комментарий" Type="nvarchar(max)" />
+        </EntityType>
+        <EntityType Name="Заказы">
+          <Key>
+            <PropertyRef Name="ID_Заказа" />
+          </Key>
+          <Property Name="ID_Заказа" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="НомерЗаказа" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="ДатаСоздания" Type="datetime" />
+          <Property Name="ID_Клиента" Type="int" Nullable="false" />
+          <Property Name="ID_ТипаЗаказа" Type="int" Nullable="false" />
+          <Property Name="ID_ТекущегоЭтапа" Type="int" Nullable="false" />
+          <Property Name="ID_ДокументаОснования" Type="int" />
+          <Property Name="ОбщаяСумма" Type="decimal" Precision="10" Scale="2" />
+          <Property Name="Примечание" Type="nvarchar(max)" />
+        </EntityType>
+        <EntityType Name="ЗоныСклада">
+          <Key>
+            <PropertyRef Name="ID_Зоны" />
+          </Key>
+          <Property Name="ID_Зоны" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Наименование" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="Описание" Type="nvarchar" MaxLength="255" />
+        </EntityType>
+        <EntityType Name="ИсторияЗаказов">
+          <Key>
+            <PropertyRef Name="ID_Записи" />
+          </Key>
+          <Property Name="ID_Записи" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="ID_Заказа" Type="int" Nullable="false" />
+          <Property Name="ID_Этапа" Type="int" Nullable="false" />
+          <Property Name="ДатаСменыЭтапа" Type="datetime" />
+          <Property Name="Пользователь" Type="nvarchar" MaxLength="100" />
+          <Property Name="Комментарий" Type="nvarchar(max)" />
+        </EntityType>
+        <EntityType Name="Клиенты">
+          <Key>
+            <PropertyRef Name="ID_Клиента" />
+          </Key>
+          <Property Name="ID_Клиента" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="НаименованиеОрганизации" Type="nvarchar" MaxLength="255" />
+          <Property Name="ФИО" Type="nvarchar" MaxLength="100" />
+          <Property Name="Телефон" Type="nvarchar" MaxLength="20" Nullable="false" />
+          <Property Name="Email" Type="nvarchar" MaxLength="100" />
+          <Property Name="Адрес" Type="nvarchar" MaxLength="255" />
+          <Property Name="ID_ТипаКлиента" Type="int" Nullable="false" />
+          <Property Name="ID_Статуса" Type="int" Nullable="false" />
+          <Property Name="ДатаРегистрации" Type="datetime" />
+          <Property Name="Комментарий" Type="nvarchar(max)" />
+        </EntityType>
+        <EntityType Name="Номенклатура">
+          <Key>
+            <PropertyRef Name="ID_Запчасти" />
+          </Key>
+          <Property Name="ID_Запчасти" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Артикул" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="Наименование" Type="nvarchar" MaxLength="255" Nullable="false" />
+          <Property Name="ЕдиницаИзмерения" Type="nvarchar" MaxLength="20" />
+          <Property Name="ЦенаЗакупочная" Type="decimal" Precision="10" Scale="2" />
+          <Property Name="ЦенаРозничная" Type="decimal" Precision="10" Scale="2" />
+          <Property Name="МинимальныйОстаток" Type="int" />
+          <Property Name="ID_Поставщика" Type="int" />
+        </EntityType>
+        <EntityType Name="Остатки">
+          <Key>
+            <PropertyRef Name="ID_Остатка" />
+          </Key>
+          <Property Name="ID_Остатка" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="ID_Запчасти" Type="int" Nullable="false" />
+          <Property Name="ID_Зоны" Type="int" Nullable="false" />
+          <Property Name="КоличествоНаличии" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityType Name="Поставщики">
+          <Key>
+            <PropertyRef Name="ID_Поставщика" />
+          </Key>
+          <Property Name="ID_Поставщика" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Наименование" Type="nvarchar" MaxLength="255" Nullable="false" />
+          <Property Name="ИНН" Type="nvarchar" MaxLength="12" />
+          <Property Name="КонтактноеЛицо" Type="nvarchar" MaxLength="100" />
+          <Property Name="Телефон" Type="nvarchar" MaxLength="20" />
+          <Property Name="Email" Type="nvarchar" MaxLength="100" />
+          <Property Name="Адрес" Type="nvarchar" MaxLength="255" />
+          <Property Name="УсловияПоставки" Type="nvarchar(max)" />
+          <Property Name="УсловияХранения" Type="nvarchar(max)" />
+        </EntityType>
+        <EntityType Name="Резервы">
+          <Key>
+            <PropertyRef Name="ID_Резерва" />
+          </Key>
+          <Property Name="ID_Резерва" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="ID_Заказа" Type="int" Nullable="false" />
+          <Property Name="ID_Запчасти" Type="int" Nullable="false" />
+          <Property Name="КоличествоРезерв" Type="int" Nullable="false" />
+          <Property Name="ID_Зоны" Type="int" Nullable="false" />
+          <Property Name="ДатаРезерва" Type="datetime" />
+        </EntityType>
+        <EntityType Name="СоставЗаказа">
+          <Key>
+            <PropertyRef Name="ID_Состава" />
+          </Key>
+          <Property Name="ID_Состава" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="ID_Заказа" Type="int" Nullable="false" />
+          <Property Name="ID_Запчасти" Type="int" Nullable="false" />
+          <Property Name="Количество" Type="int" Nullable="false" />
+          <Property Name="ЦенаФиксация" Type="decimal" Precision="10" Scale="2" Nullable="false" />
+          <Property Name="Сумма" Type="decimal" Precision="21" Scale="2" StoreGeneratedPattern="Computed" />
+        </EntityType>
+        <EntityType Name="СтатусыКлиентов">
+          <Key>
+            <PropertyRef Name="ID_Статуса" />
+          </Key>
+          <Property Name="ID_Статуса" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Наименование" Type="nvarchar" MaxLength="50" Nullable="false" />
+        </EntityType>
+        <EntityType Name="ТипыДокументов">
+          <Key>
+            <PropertyRef Name="ID_ТипаДокумента" />
+          </Key>
+          <Property Name="ID_ТипаДокумента" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Наименование" Type="nvarchar" MaxLength="50" Nullable="false" />
+        </EntityType>
+        <EntityType Name="ТипыЗаказов">
+          <Key>
+            <PropertyRef Name="ID_ТипаЗаказа" />
+          </Key>
+          <Property Name="ID_ТипаЗаказа" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Наименование" Type="nvarchar" MaxLength="50" Nullable="false" />
+        </EntityType>
+        <EntityType Name="ТипыКлиентов">
+          <Key>
+            <PropertyRef Name="ID_ТипаКлиента" />
+          </Key>
+          <Property Name="ID_ТипаКлиента" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Наименование" Type="nvarchar" MaxLength="50" Nullable="false" />
+        </EntityType>
+        <EntityType Name="ЭтапыЗаказа">
+          <Key>
+            <PropertyRef Name="ID_Этапа" />
+          </Key>
+          <Property Name="ID_Этапа" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Наименование" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="ПорядковыйНомер" Type="int" Nullable="false" />
+          <Property Name="Описание" Type="nvarchar" MaxLength="255" />
+        </EntityType>
+        <Association Name="FK__ДвиженияТ__ID_До__628FA481">
+          <End Role="Документы" Type="Self.Документы" Multiplicity="0..1" />
+          <End Role="ДвиженияТоваров" Type="Self.ДвиженияТоваров" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Документы">
+              <PropertyRef Name="ID_Документа" />
+            </Principal>
+            <Dependent Role="ДвиженияТоваров">
+              <PropertyRef Name="ID_Документа" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__ДвиженияТ__ID_За__5FB337D6">
+          <End Role="Номенклатура" Type="Self.Номенклатура" Multiplicity="1" />
+          <End Role="ДвиженияТоваров" Type="Self.ДвиженияТоваров" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Номенклатура">
+              <PropertyRef Name="ID_Запчасти" />
+            </Principal>
+            <Dependent Role="ДвиженияТоваров">
+              <PropertyRef Name="ID_Запчасти" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__ДвиженияТ__ID_Зо__60A75C0F">
+          <End Role="ЗоныСклада" Type="Self.ЗоныСклада" Multiplicity="0..1" />
+          <End Role="ДвиженияТоваров" Type="Self.ДвиженияТоваров" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="ЗоныСклада">
+              <PropertyRef Name="ID_Зоны" />
+            </Principal>
+            <Dependent Role="ДвиженияТоваров">
+              <PropertyRef Name="ID_ЗоныОткуда" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__ДвиженияТ__ID_Зо__619B8048">
+          <End Role="ЗоныСклада" Type="Self.ЗоныСклада" Multiplicity="0..1" />
+          <End Role="ДвиженияТоваров" Type="Self.ДвиженияТоваров" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="ЗоныСклада">
+              <PropertyRef Name="ID_Зоны" />
+            </Principal>
+            <Dependent Role="ДвиженияТоваров">
+              <PropertyRef Name="ID_ЗоныКуда" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Документы__ID_Кл__4316F928">
+          <End Role="Клиенты" Type="Self.Клиенты" Multiplicity="1" />
+          <End Role="Документы" Type="Self.Документы" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Клиенты">
+              <PropertyRef Name="ID_Клиента" />
+            </Principal>
+            <Dependent Role="Документы">
+              <PropertyRef Name="ID_Клиента" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Документы__ID_Ти__4222D4EF">
+          <End Role="ТипыДокументов" Type="Self.ТипыДокументов" Multiplicity="1" />
+          <End Role="Документы" Type="Self.Документы" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="ТипыДокументов">
+              <PropertyRef Name="ID_ТипаДокумента" />
+            </Principal>
+            <Dependent Role="Документы">
+              <PropertyRef Name="ID_ТипаДокумента" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Заказы__ID_Докум__4AB81AF0">
+          <End Role="Документы" Type="Self.Документы" Multiplicity="0..1" />
+          <End Role="Заказы" Type="Self.Заказы" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Документы">
+              <PropertyRef Name="ID_Документа" />
+            </Principal>
+            <Dependent Role="Заказы">
+              <PropertyRef Name="ID_ДокументаОснования" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Заказы__ID_Клиен__47DBAE45">
+          <End Role="Клиенты" Type="Self.Клиенты" Multiplicity="1" />
+          <End Role="Заказы" Type="Self.Заказы" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Клиенты">
+              <PropertyRef Name="ID_Клиента" />
+            </Principal>
+            <Dependent Role="Заказы">
+              <PropertyRef Name="ID_Клиента" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Заказы__ID_Текущ__49C3F6B7">
+          <End Role="ЭтапыЗаказа" Type="Self.ЭтапыЗаказа" Multiplicity="1" />
+          <End Role="Заказы" Type="Self.Заказы" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="ЭтапыЗаказа">
+              <PropertyRef Name="ID_Этапа" />
+            </Principal>
+            <Dependent Role="Заказы">
+              <PropertyRef Name="ID_ТекущегоЭтапа" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Заказы__ID_ТипаЗ__48CFD27E">
+          <End Role="ТипыЗаказов" Type="Self.ТипыЗаказов" Multiplicity="1" />
+          <End Role="Заказы" Type="Self.Заказы" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="ТипыЗаказов">
+              <PropertyRef Name="ID_ТипаЗаказа" />
+            </Principal>
+            <Dependent Role="Заказы">
+              <PropertyRef Name="ID_ТипаЗаказа" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__ИсторияЗа__ID_За__656C112C">
+          <End Role="Заказы" Type="Self.Заказы" Multiplicity="1">
+            <OnDelete Action="Cascade" />
+          </End>
+          <End Role="ИсторияЗаказов" Type="Self.ИсторияЗаказов" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Заказы">
+              <PropertyRef Name="ID_Заказа" />
+            </Principal>
+            <Dependent Role="ИсторияЗаказов">
+              <PropertyRef Name="ID_Заказа" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__ИсторияЗа__ID_Эт__66603565">
+          <End Role="ЭтапыЗаказа" Type="Self.ЭтапыЗаказа" Multiplicity="1" />
+          <End Role="ИсторияЗаказов" Type="Self.ИсторияЗаказов" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="ЭтапыЗаказа">
+              <PropertyRef Name="ID_Этапа" />
+            </Principal>
+            <Dependent Role="ИсторияЗаказов">
+              <PropertyRef Name="ID_Этапа" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Клиенты__ID_Стат__38996AB5">
+          <End Role="СтатусыКлиентов" Type="Self.СтатусыКлиентов" Multiplicity="1" />
+          <End Role="Клиенты" Type="Self.Клиенты" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="СтатусыКлиентов">
+              <PropertyRef Name="ID_Статуса" />
+            </Principal>
+            <Dependent Role="Клиенты">
+              <PropertyRef Name="ID_Статуса" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Клиенты__ID_Типа__37A5467C">
+          <End Role="ТипыКлиентов" Type="Self.ТипыКлиентов" Multiplicity="1" />
+          <End Role="Клиенты" Type="Self.Клиенты" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="ТипыКлиентов">
+              <PropertyRef Name="ID_ТипаКлиента" />
+            </Principal>
+            <Dependent Role="Клиенты">
+              <PropertyRef Name="ID_ТипаКлиента" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Номенклат__ID_По__3E52440B">
+          <End Role="Поставщики" Type="Self.Поставщики" Multiplicity="0..1" />
+          <End Role="Номенклатура" Type="Self.Номенклатура" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Поставщики">
+              <PropertyRef Name="ID_Поставщика" />
+            </Principal>
+            <Dependent Role="Номенклатура">
+              <PropertyRef Name="ID_Поставщика" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Остатки__ID_Запч__52593CB8">
+          <End Role="Номенклатура" Type="Self.Номенклатура" Multiplicity="1" />
+          <End Role="Остатки" Type="Self.Остатки" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Номенклатура">
+              <PropertyRef Name="ID_Запчасти" />
+            </Principal>
+            <Dependent Role="Остатки">
+              <PropertyRef Name="ID_Запчасти" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Остатки__ID_Зоны__534D60F1">
+          <End Role="ЗоныСклада" Type="Self.ЗоныСклада" Multiplicity="1" />
+          <End Role="Остатки" Type="Self.Остатки" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="ЗоныСклада">
+              <PropertyRef Name="ID_Зоны" />
+            </Principal>
+            <Dependent Role="Остатки">
+              <PropertyRef Name="ID_Зоны" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Резервы__ID_Зака__571DF1D5">
+          <End Role="Заказы" Type="Self.Заказы" Multiplicity="1" />
+          <End Role="Резервы" Type="Self.Резервы" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Заказы">
+              <PropertyRef Name="ID_Заказа" />
+            </Principal>
+            <Dependent Role="Резервы">
+              <PropertyRef Name="ID_Заказа" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Резервы__ID_Запч__5812160E">
+          <End Role="Номенклатура" Type="Self.Номенклатура" Multiplicity="1" />
+          <End Role="Резервы" Type="Self.Резервы" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Номенклатура">
+              <PropertyRef Name="ID_Запчасти" />
+            </Principal>
+            <Dependent Role="Резервы">
+              <PropertyRef Name="ID_Запчасти" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Резервы__ID_Зоны__59FA5E80">
+          <End Role="ЗоныСклада" Type="Self.ЗоныСклада" Multiplicity="1" />
+          <End Role="Резервы" Type="Self.Резервы" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="ЗоныСклада">
+              <PropertyRef Name="ID_Зоны" />
+            </Principal>
+            <Dependent Role="Резервы">
+              <PropertyRef Name="ID_Зоны" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__СоставЗак__ID_За__4D94879B">
+          <End Role="Заказы" Type="Self.Заказы" Multiplicity="1">
+            <OnDelete Action="Cascade" />
+          </End>
+          <End Role="СоставЗаказа" Type="Self.СоставЗаказа" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Заказы">
+              <PropertyRef Name="ID_Заказа" />
+            </Principal>
+            <Dependent Role="СоставЗаказа">
+              <PropertyRef Name="ID_Заказа" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__СоставЗак__ID_За__4E88ABD4">
+          <End Role="Номенклатура" Type="Self.Номенклатура" Multiplicity="1" />
+          <End Role="СоставЗаказа" Type="Self.СоставЗаказа" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Номенклатура">
+              <PropertyRef Name="ID_Запчасти" />
+            </Principal>
+            <Dependent Role="СоставЗаказа">
+              <PropertyRef Name="ID_Запчасти" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="Хранилище ServiceBitDBModelContainer">
+          <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="ДвиженияТоваров" EntityType="Self.ДвиженияТоваров" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Документы" EntityType="Self.Документы" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Заказы" EntityType="Self.Заказы" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="ЗоныСклада" EntityType="Self.ЗоныСклада" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="ИсторияЗаказов" EntityType="Self.ИсторияЗаказов" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Клиенты" EntityType="Self.Клиенты" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Номенклатура" EntityType="Self.Номенклатура" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Остатки" EntityType="Self.Остатки" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Поставщики" EntityType="Self.Поставщики" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="Резервы" EntityType="Self.Резервы" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="СоставЗаказа" EntityType="Self.СоставЗаказа" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="СтатусыКлиентов" EntityType="Self.СтатусыКлиентов" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="ТипыДокументов" EntityType="Self.ТипыДокументов" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="ТипыЗаказов" EntityType="Self.ТипыЗаказов" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="ТипыКлиентов" EntityType="Self.ТипыКлиентов" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="ЭтапыЗаказа" EntityType="Self.ЭтапыЗаказа" Schema="dbo" store:Type="Tables" />
+          <AssociationSet Name="FK__ДвиженияТ__ID_До__628FA481" Association="Self.FK__ДвиженияТ__ID_До__628FA481">
+            <End Role="Документы" EntitySet="Документы" />
+            <End Role="ДвиженияТоваров" EntitySet="ДвиженияТоваров" />
+          </AssociationSet>
+          <AssociationSet Name="FK__ДвиженияТ__ID_За__5FB337D6" Association="Self.FK__ДвиженияТ__ID_За__5FB337D6">
+            <End Role="Номенклатура" EntitySet="Номенклатура" />
+            <End Role="ДвиженияТоваров" EntitySet="ДвиженияТоваров" />
+          </AssociationSet>
+          <AssociationSet Name="FK__ДвиженияТ__ID_Зо__60A75C0F" Association="Self.FK__ДвиженияТ__ID_Зо__60A75C0F">
+            <End Role="ЗоныСклада" EntitySet="ЗоныСклада" />
+            <End Role="ДвиженияТоваров" EntitySet="ДвиженияТоваров" />
+          </AssociationSet>
+          <AssociationSet Name="FK__ДвиженияТ__ID_Зо__619B8048" Association="Self.FK__ДвиженияТ__ID_Зо__619B8048">
+            <End Role="ЗоныСклада" EntitySet="ЗоныСклада" />
+            <End Role="ДвиженияТоваров" EntitySet="ДвиженияТоваров" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Документы__ID_Кл__4316F928" Association="Self.FK__Документы__ID_Кл__4316F928">
+            <End Role="Клиенты" EntitySet="Клиенты" />
+            <End Role="Документы" EntitySet="Документы" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Документы__ID_Ти__4222D4EF" Association="Self.FK__Документы__ID_Ти__4222D4EF">
+            <End Role="ТипыДокументов" EntitySet="ТипыДокументов" />
+            <End Role="Документы" EntitySet="Документы" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Заказы__ID_Докум__4AB81AF0" Association="Self.FK__Заказы__ID_Докум__4AB81AF0">
+            <End Role="Документы" EntitySet="Документы" />
+            <End Role="Заказы" EntitySet="Заказы" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Заказы__ID_Клиен__47DBAE45" Association="Self.FK__Заказы__ID_Клиен__47DBAE45">
+            <End Role="Клиенты" EntitySet="Клиенты" />
+            <End Role="Заказы" EntitySet="Заказы" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Заказы__ID_Текущ__49C3F6B7" Association="Self.FK__Заказы__ID_Текущ__49C3F6B7">
+            <End Role="ЭтапыЗаказа" EntitySet="ЭтапыЗаказа" />
+            <End Role="Заказы" EntitySet="Заказы" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Заказы__ID_ТипаЗ__48CFD27E" Association="Self.FK__Заказы__ID_ТипаЗ__48CFD27E">
+            <End Role="ТипыЗаказов" EntitySet="ТипыЗаказов" />
+            <End Role="Заказы" EntitySet="Заказы" />
+          </AssociationSet>
+          <AssociationSet Name="FK__ИсторияЗа__ID_За__656C112C" Association="Self.FK__ИсторияЗа__ID_За__656C112C">
+            <End Role="Заказы" EntitySet="Заказы" />
+            <End Role="ИсторияЗаказов" EntitySet="ИсторияЗаказов" />
+          </AssociationSet>
+          <AssociationSet Name="FK__ИсторияЗа__ID_Эт__66603565" Association="Self.FK__ИсторияЗа__ID_Эт__66603565">
+            <End Role="ЭтапыЗаказа" EntitySet="ЭтапыЗаказа" />
+            <End Role="ИсторияЗаказов" EntitySet="ИсторияЗаказов" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Клиенты__ID_Стат__38996AB5" Association="Self.FK__Клиенты__ID_Стат__38996AB5">
+            <End Role="СтатусыКлиентов" EntitySet="СтатусыКлиентов" />
+            <End Role="Клиенты" EntitySet="Клиенты" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Клиенты__ID_Типа__37A5467C" Association="Self.FK__Клиенты__ID_Типа__37A5467C">
+            <End Role="ТипыКлиентов" EntitySet="ТипыКлиентов" />
+            <End Role="Клиенты" EntitySet="Клиенты" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Номенклат__ID_По__3E52440B" Association="Self.FK__Номенклат__ID_По__3E52440B">
+            <End Role="Поставщики" EntitySet="Поставщики" />
+            <End Role="Номенклатура" EntitySet="Номенклатура" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Остатки__ID_Запч__52593CB8" Association="Self.FK__Остатки__ID_Запч__52593CB8">
+            <End Role="Номенклатура" EntitySet="Номенклатура" />
+            <End Role="Остатки" EntitySet="Остатки" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Остатки__ID_Зоны__534D60F1" Association="Self.FK__Остатки__ID_Зоны__534D60F1">
+            <End Role="ЗоныСклада" EntitySet="ЗоныСклада" />
+            <End Role="Остатки" EntitySet="Остатки" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Резервы__ID_Зака__571DF1D5" Association="Self.FK__Резервы__ID_Зака__571DF1D5">
+            <End Role="Заказы" EntitySet="Заказы" />
+            <End Role="Резервы" EntitySet="Резервы" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Резервы__ID_Запч__5812160E" Association="Self.FK__Резервы__ID_Запч__5812160E">
+            <End Role="Номенклатура" EntitySet="Номенклатура" />
+            <End Role="Резервы" EntitySet="Резервы" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Резервы__ID_Зоны__59FA5E80" Association="Self.FK__Резервы__ID_Зоны__59FA5E80">
+            <End Role="ЗоныСклада" EntitySet="ЗоныСклада" />
+            <End Role="Резервы" EntitySet="Резервы" />
+          </AssociationSet>
+          <AssociationSet Name="FK__СоставЗак__ID_За__4D94879B" Association="Self.FK__СоставЗак__ID_За__4D94879B">
+            <End Role="Заказы" EntitySet="Заказы" />
+            <End Role="СоставЗаказа" EntitySet="СоставЗаказа" />
+          </AssociationSet>
+          <AssociationSet Name="FK__СоставЗак__ID_За__4E88ABD4" Association="Self.FK__СоставЗак__ID_За__4E88ABD4">
+            <End Role="Номенклатура" EntitySet="Номенклатура" />
+            <End Role="СоставЗаказа" EntitySet="СоставЗаказа" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="ServiceBitDBModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="sysdiagrams">
+          <Key>
+            <PropertyRef Name="diagram_id" />
+          </Key>
+          <Property Name="name" Type="String" MaxLength="128" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="principal_id" Type="Int32" Nullable="false" />
+          <Property Name="diagram_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="version" Type="Int32" />
+          <Property Name="definition" Type="Binary" MaxLength="Max" FixedLength="false" />
+        </EntityType>
+        <EntityType Name="ДвиженияТоваров">
+          <Key>
+            <PropertyRef Name="ID_Движения" />
+          </Key>
+          <Property Name="ID_Движения" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="ДатаДвижения" Type="DateTime" Precision="3" />
+          <Property Name="ТипДвижения" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+          <Property Name="ID_Запчасти" Type="Int32" Nullable="false" />
+          <Property Name="Количество" Type="Int32" Nullable="false" />
+          <Property Name="ID_ЗоныОткуда" Type="Int32" />
+          <Property Name="ID_ЗоныКуда" Type="Int32" />
+          <Property Name="ID_Документа" Type="Int32" />
+          <Property Name="Комментарий" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+          <NavigationProperty Name="Документы" Relationship="Self.FK__ДвиженияТ__ID_До__628FA481" FromRole="ДвиженияТоваров" ToRole="Документы" />
+          <NavigationProperty Name="Номенклатура" Relationship="Self.FK__ДвиженияТ__ID_За__5FB337D6" FromRole="ДвиженияТоваров" ToRole="Номенклатура" />
+          <NavigationProperty Name="ЗоныСклада" Relationship="Self.FK__ДвиженияТ__ID_Зо__60A75C0F" FromRole="ДвиженияТоваров" ToRole="ЗоныСклада" />
+          <NavigationProperty Name="ЗоныСклада1" Relationship="Self.FK__ДвиженияТ__ID_Зо__619B8048" FromRole="ДвиженияТоваров" ToRole="ЗоныСклада" />
+        </EntityType>
+        <EntityType Name="Документы">
+          <Key>
+            <PropertyRef Name="ID_Документа" />
+          </Key>
+          <Property Name="ID_Документа" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="НомерДокумента" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="ДатаСоздания" Type="DateTime" Precision="3" />
+          <Property Name="ID_ТипаДокумента" Type="Int32" Nullable="false" />
+          <Property Name="ID_Клиента" Type="Int32" Nullable="false" />
+          <Property Name="СуммаДокумента" Type="Decimal" Precision="10" Scale="2" />
+          <Property Name="Комментарий" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+          <NavigationProperty Name="ДвиженияТоваров" Relationship="Self.FK__ДвиженияТ__ID_До__628FA481" FromRole="Документы" ToRole="ДвиженияТоваров" />
+          <NavigationProperty Name="Клиенты" Relationship="Self.FK__Документы__ID_Кл__4316F928" FromRole="Документы" ToRole="Клиенты" />
+          <NavigationProperty Name="ТипыДокументов" Relationship="Self.FK__Документы__ID_Ти__4222D4EF" FromRole="Документы" ToRole="ТипыДокументов" />
+          <NavigationProperty Name="Заказы" Relationship="Self.FK__Заказы__ID_Докум__4AB81AF0" FromRole="Документы" ToRole="Заказы" />
+        </EntityType>
+        <EntityType Name="Заказы">
+          <Key>
+            <PropertyRef Name="ID_Заказа" />
+          </Key>
+          <Property Name="ID_Заказа" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="НомерЗаказа" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="ДатаСоздания" Type="DateTime" Precision="3" />
+          <Property Name="ID_Клиента" Type="Int32" Nullable="false" />
+          <Property Name="ID_ТипаЗаказа" Type="Int32" Nullable="false" />
+          <Property Name="ID_ТекущегоЭтапа" Type="Int32" Nullable="false" />
+          <Property Name="ID_ДокументаОснования" Type="Int32" />
+          <Property Name="ОбщаяСумма" Type="Decimal" Precision="10" Scale="2" />
+          <Property Name="Примечание" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+          <NavigationProperty Name="Документы" Relationship="Self.FK__Заказы__ID_Докум__4AB81AF0" FromRole="Заказы" ToRole="Документы" />
+          <NavigationProperty Name="Клиенты" Relationship="Self.FK__Заказы__ID_Клиен__47DBAE45" FromRole="Заказы" ToRole="Клиенты" />
+          <NavigationProperty Name="ЭтапыЗаказа" Relationship="Self.FK__Заказы__ID_Текущ__49C3F6B7" FromRole="Заказы" ToRole="ЭтапыЗаказа" />
+          <NavigationProperty Name="ТипыЗаказов" Relationship="Self.FK__Заказы__ID_ТипаЗ__48CFD27E" FromRole="Заказы" ToRole="ТипыЗаказов" />
+          <NavigationProperty Name="ИсторияЗаказов" Relationship="Self.FK__ИсторияЗа__ID_За__656C112C" FromRole="Заказы" ToRole="ИсторияЗаказов" />
+          <NavigationProperty Name="Резервы" Relationship="Self.FK__Резервы__ID_Зака__571DF1D5" FromRole="Заказы" ToRole="Резервы" />
+          <NavigationProperty Name="СоставЗаказа" Relationship="Self.FK__СоставЗак__ID_За__4D94879B" FromRole="Заказы" ToRole="СоставЗаказа" />
+        </EntityType>
+        <EntityType Name="ЗоныСклада">
+          <Key>
+            <PropertyRef Name="ID_Зоны" />
+          </Key>
+          <Property Name="ID_Зоны" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Наименование" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Описание" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+          <NavigationProperty Name="ДвиженияТоваров" Relationship="Self.FK__ДвиженияТ__ID_Зо__60A75C0F" FromRole="ЗоныСклада" ToRole="ДвиженияТоваров" />
+          <NavigationProperty Name="ДвиженияТоваров1" Relationship="Self.FK__ДвиженияТ__ID_Зо__619B8048" FromRole="ЗоныСклада" ToRole="ДвиженияТоваров" />
+          <NavigationProperty Name="Остатки" Relationship="Self.FK__Остатки__ID_Зоны__534D60F1" FromRole="ЗоныСклада" ToRole="Остатки" />
+          <NavigationProperty Name="Резервы" Relationship="Self.FK__Резервы__ID_Зоны__59FA5E80" FromRole="ЗоныСклада" ToRole="Резервы" />
+        </EntityType>
+        <EntityType Name="ИсторияЗаказов">
+          <Key>
+            <PropertyRef Name="ID_Записи" />
+          </Key>
+          <Property Name="ID_Записи" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="ID_Заказа" Type="Int32" Nullable="false" />
+          <Property Name="ID_Этапа" Type="Int32" Nullable="false" />
+          <Property Name="ДатаСменыЭтапа" Type="DateTime" Precision="3" />
+          <Property Name="Пользователь" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Комментарий" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+          <NavigationProperty Name="Заказы" Relationship="Self.FK__ИсторияЗа__ID_За__656C112C" FromRole="ИсторияЗаказов" ToRole="Заказы" />
+          <NavigationProperty Name="ЭтапыЗаказа" Relationship="Self.FK__ИсторияЗа__ID_Эт__66603565" FromRole="ИсторияЗаказов" ToRole="ЭтапыЗаказа" />
+        </EntityType>
+        <EntityType Name="Клиенты">
+          <Key>
+            <PropertyRef Name="ID_Клиента" />
+          </Key>
+          <Property Name="ID_Клиента" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="НаименованиеОрганизации" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+          <Property Name="ФИО" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Телефон" Type="String" MaxLength="20" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Email" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Адрес" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+          <Property Name="ID_ТипаКлиента" Type="Int32" Nullable="false" />
+          <Property Name="ID_Статуса" Type="Int32" Nullable="false" />
+          <Property Name="ДатаРегистрации" Type="DateTime" Precision="3" />
+          <Property Name="Комментарий" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+          <NavigationProperty Name="Документы" Relationship="Self.FK__Документы__ID_Кл__4316F928" FromRole="Клиенты" ToRole="Документы" />
+          <NavigationProperty Name="Заказы" Relationship="Self.FK__Заказы__ID_Клиен__47DBAE45" FromRole="Клиенты" ToRole="Заказы" />
+          <NavigationProperty Name="СтатусыКлиентов" Relationship="Self.FK__Клиенты__ID_Стат__38996AB5" FromRole="Клиенты" ToRole="СтатусыКлиентов" />
+          <NavigationProperty Name="ТипыКлиентов" Relationship="Self.FK__Клиенты__ID_Типа__37A5467C" FromRole="Клиенты" ToRole="ТипыКлиентов" />
+        </EntityType>
+        <EntityType Name="Номенклатура">
+          <Key>
+            <PropertyRef Name="ID_Запчасти" />
+          </Key>
+          <Property Name="ID_Запчасти" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Артикул" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="Наименование" Type="String" MaxLength="255" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="ЕдиницаИзмерения" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+          <Property Name="ЦенаЗакупочная" Type="Decimal" Precision="10" Scale="2" />
+          <Property Name="ЦенаРозничная" Type="Decimal" Precision="10" Scale="2" />
+          <Property Name="МинимальныйОстаток" Type="Int32" />
+          <Property Name="ID_Поставщика" Type="Int32" />
+          <NavigationProperty Name="ДвиженияТоваров" Relationship="Self.FK__ДвиженияТ__ID_За__5FB337D6" FromRole="Номенклатура" ToRole="ДвиженияТоваров" />
+          <NavigationProperty Name="Поставщики" Relationship="Self.FK__Номенклат__ID_По__3E52440B" FromRole="Номенклатура" ToRole="Поставщики" />
+          <NavigationProperty Name="Остатки" Relationship="Self.FK__Остатки__ID_Запч__52593CB8" FromRole="Номенклатура" ToRole="Остатки" />
+          <NavigationProperty Name="Резервы" Relationship="Self.FK__Резервы__ID_Запч__5812160E" FromRole="Номенклатура" ToRole="Резервы" />
+          <NavigationProperty Name="СоставЗаказа" Relationship="Self.FK__СоставЗак__ID_За__4E88ABD4" FromRole="Номенклатура" ToRole="СоставЗаказа" />
+        </EntityType>
+        <EntityType Name="Остатки">
+          <Key>
+            <PropertyRef Name="ID_Остатка" />
+          </Key>
+          <Property Name="ID_Остатка" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="ID_Запчасти" Type="Int32" Nullable="false" />
+          <Property Name="ID_Зоны" Type="Int32" Nullable="false" />
+          <Property Name="КоличествоНаличии" Type="Int32" Nullable="false" />
+          <NavigationProperty Name="ЗоныСклада" Relationship="Self.FK__Остатки__ID_Зоны__534D60F1" FromRole="Остатки" ToRole="ЗоныСклада" />
+          <NavigationProperty Name="Номенклатура" Relationship="Self.FK__Остатки__ID_Запч__52593CB8" FromRole="Остатки" ToRole="Номенклатура" />
+        </EntityType>
+        <EntityType Name="Поставщики">
+          <Key>
+            <PropertyRef Name="ID_Поставщика" />
+          </Key>
+          <Property Name="ID_Поставщика" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Наименование" Type="String" MaxLength="255" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="ИНН" Type="String" MaxLength="12" FixedLength="false" Unicode="true" />
+          <Property Name="КонтактноеЛицо" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Телефон" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+          <Property Name="Email" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="Адрес" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+          <Property Name="УсловияПоставки" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+          <Property Name="УсловияХранения" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+          <NavigationProperty Name="Номенклатура" Relationship="Self.FK__Номенклат__ID_По__3E52440B" FromRole="Поставщики" ToRole="Номенклатура" />
+        </EntityType>
+        <EntityType Name="Резервы">
+          <Key>
+            <PropertyRef Name="ID_Резерва" />
+          </Key>
+          <Property Name="ID_Резерва" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="ID_Заказа" Type="Int32" Nullable="false" />
+          <Property Name="ID_Запчасти" Type="Int32" Nullable="false" />
+          <Property Name="КоличествоРезерв" Type="Int32" Nullable="false" />
+          <Property Name="ID_Зоны" Type="Int32" Nullable="false" />
+          <Property Name="ДатаРезерва" Type="DateTime" Precision="3" />
+          <NavigationProperty Name="Заказы" Relationship="Self.FK__Резервы__ID_Зака__571DF1D5" FromRole="Резервы" ToRole="Заказы" />
+          <NavigationProperty Name="ЗоныСклада" Relationship="Self.FK__Резервы__ID_Зоны__59FA5E80" FromRole="Резервы" ToRole="ЗоныСклада" />
+          <NavigationProperty Name="Номенклатура" Relationship="Self.FK__Резервы__ID_Запч__5812160E" FromRole="Резервы" ToRole="Номенклатура" />
+        </EntityType>
+        <EntityType Name="СоставЗаказа">
+          <Key>
+            <PropertyRef Name="ID_Состава" />
+          </Key>
+          <Property Name="ID_Состава" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="ID_Заказа" Type="Int32" Nullable="false" />
+          <Property Name="ID_Запчасти" Type="Int32" Nullable="false" />
+          <Property Name="Количество" Type="Int32" Nullable="false" />
+          <Property Name="ЦенаФиксация" Type="Decimal" Precision="10" Scale="2" Nullable="false" />
+          <Property Name="Сумма" Type="Decimal" Precision="21" Scale="2" annotation:StoreGeneratedPattern="Computed" />
+          <NavigationProperty Name="Заказы" Relationship="Self.FK__СоставЗак__ID_За__4D94879B" FromRole="СоставЗаказа" ToRole="Заказы" />
+          <NavigationProperty Name="Номенклатура" Relationship="Self.FK__СоставЗак__ID_За__4E88ABD4" FromRole="СоставЗаказа" ToRole="Номенклатура" />
+        </EntityType>
+        <EntityType Name="СтатусыКлиентов">
+          <Key>
+            <PropertyRef Name="ID_Статуса" />
+          </Key>
+          <Property Name="ID_Статуса" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Наименование" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+          <NavigationProperty Name="Клиенты" Relationship="Self.FK__Клиенты__ID_Стат__38996AB5" FromRole="СтатусыКлиентов" ToRole="Клиенты" />
+        </EntityType>
+        <EntityType Name="ТипыДокументов">
+          <Key>
+            <PropertyRef Name="ID_ТипаДокумента" />
+          </Key>
+          <Property Name="ID_ТипаДокумента" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Наименование" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+          <NavigationProperty Name="Документы" Relationship="Self.FK__Документы__ID_Ти__4222D4EF" FromRole="ТипыДокументов" ToRole="Документы" />
+        </EntityType>
+        <EntityType Name="ТипыЗаказов">
+          <Key>
+            <PropertyRef Name="ID_ТипаЗаказа" />
+          </Key>
+          <Property Name="ID_ТипаЗаказа" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Наименование" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+          <NavigationProperty Name="Заказы" Relationship="Self.FK__Заказы__ID_ТипаЗ__48CFD27E" FromRole="ТипыЗаказов" ToRole="Заказы" />
+        </EntityType>
+        <EntityType Name="ТипыКлиентов">
+          <Key>
+            <PropertyRef Name="ID_ТипаКлиента" />
+          </Key>
+          <Property Name="ID_ТипаКлиента" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Наименование" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+          <NavigationProperty Name="Клиенты" Relationship="Self.FK__Клиенты__ID_Типа__37A5467C" FromRole="ТипыКлиентов" ToRole="Клиенты" />
+        </EntityType>
+        <EntityType Name="ЭтапыЗаказа">
+          <Key>
+            <PropertyRef Name="ID_Этапа" />
+          </Key>
+          <Property Name="ID_Этапа" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Наименование" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="ПорядковыйНомер" Type="Int32" Nullable="false" />
+          <Property Name="Описание" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+          <NavigationProperty Name="Заказы" Relationship="Self.FK__Заказы__ID_Текущ__49C3F6B7" FromRole="ЭтапыЗаказа" ToRole="Заказы" />
+          <NavigationProperty Name="ИсторияЗаказов" Relationship="Self.FK__ИсторияЗа__ID_Эт__66603565" FromRole="ЭтапыЗаказа" ToRole="ИсторияЗаказов" />
+        </EntityType>
+        <Association Name="FK__ДвиженияТ__ID_До__628FA481">
+          <End Role="Документы" Type="Self.Документы" Multiplicity="0..1" />
+          <End Role="ДвиженияТоваров" Type="Self.ДвиженияТоваров" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Документы">
+              <PropertyRef Name="ID_Документа" />
+            </Principal>
+            <Dependent Role="ДвиженияТоваров">
+              <PropertyRef Name="ID_Документа" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__ДвиженияТ__ID_За__5FB337D6">
+          <End Role="Номенклатура" Type="Self.Номенклатура" Multiplicity="1" />
+          <End Role="ДвиженияТоваров" Type="Self.ДвиженияТоваров" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Номенклатура">
+              <PropertyRef Name="ID_Запчасти" />
+            </Principal>
+            <Dependent Role="ДвиженияТоваров">
+              <PropertyRef Name="ID_Запчасти" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__ДвиженияТ__ID_Зо__60A75C0F">
+          <End Role="ЗоныСклада" Type="Self.ЗоныСклада" Multiplicity="0..1" />
+          <End Role="ДвиженияТоваров" Type="Self.ДвиженияТоваров" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="ЗоныСклада">
+              <PropertyRef Name="ID_Зоны" />
+            </Principal>
+            <Dependent Role="ДвиженияТоваров">
+              <PropertyRef Name="ID_ЗоныОткуда" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__ДвиженияТ__ID_Зо__619B8048">
+          <End Role="ЗоныСклада" Type="Self.ЗоныСклада" Multiplicity="0..1" />
+          <End Role="ДвиженияТоваров" Type="Self.ДвиженияТоваров" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="ЗоныСклада">
+              <PropertyRef Name="ID_Зоны" />
+            </Principal>
+            <Dependent Role="ДвиженияТоваров">
+              <PropertyRef Name="ID_ЗоныКуда" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Документы__ID_Кл__4316F928">
+          <End Role="Клиенты" Type="Self.Клиенты" Multiplicity="1" />
+          <End Role="Документы" Type="Self.Документы" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Клиенты">
+              <PropertyRef Name="ID_Клиента" />
+            </Principal>
+            <Dependent Role="Документы">
+              <PropertyRef Name="ID_Клиента" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Документы__ID_Ти__4222D4EF">
+          <End Role="ТипыДокументов" Type="Self.ТипыДокументов" Multiplicity="1" />
+          <End Role="Документы" Type="Self.Документы" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="ТипыДокументов">
+              <PropertyRef Name="ID_ТипаДокумента" />
+            </Principal>
+            <Dependent Role="Документы">
+              <PropertyRef Name="ID_ТипаДокумента" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Заказы__ID_Докум__4AB81AF0">
+          <End Role="Документы" Type="Self.Документы" Multiplicity="0..1" />
+          <End Role="Заказы" Type="Self.Заказы" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Документы">
+              <PropertyRef Name="ID_Документа" />
+            </Principal>
+            <Dependent Role="Заказы">
+              <PropertyRef Name="ID_ДокументаОснования" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Заказы__ID_Клиен__47DBAE45">
+          <End Role="Клиенты" Type="Self.Клиенты" Multiplicity="1" />
+          <End Role="Заказы" Type="Self.Заказы" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Клиенты">
+              <PropertyRef Name="ID_Клиента" />
+            </Principal>
+            <Dependent Role="Заказы">
+              <PropertyRef Name="ID_Клиента" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Заказы__ID_Текущ__49C3F6B7">
+          <End Role="ЭтапыЗаказа" Type="Self.ЭтапыЗаказа" Multiplicity="1" />
+          <End Role="Заказы" Type="Self.Заказы" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="ЭтапыЗаказа">
+              <PropertyRef Name="ID_Этапа" />
+            </Principal>
+            <Dependent Role="Заказы">
+              <PropertyRef Name="ID_ТекущегоЭтапа" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Заказы__ID_ТипаЗ__48CFD27E">
+          <End Role="ТипыЗаказов" Type="Self.ТипыЗаказов" Multiplicity="1" />
+          <End Role="Заказы" Type="Self.Заказы" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="ТипыЗаказов">
+              <PropertyRef Name="ID_ТипаЗаказа" />
+            </Principal>
+            <Dependent Role="Заказы">
+              <PropertyRef Name="ID_ТипаЗаказа" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__ИсторияЗа__ID_За__656C112C">
+          <End Role="Заказы" Type="Self.Заказы" Multiplicity="1">
+            <OnDelete Action="Cascade" />
+          </End>
+          <End Role="ИсторияЗаказов" Type="Self.ИсторияЗаказов" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Заказы">
+              <PropertyRef Name="ID_Заказа" />
+            </Principal>
+            <Dependent Role="ИсторияЗаказов">
+              <PropertyRef Name="ID_Заказа" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Резервы__ID_Зака__571DF1D5">
+          <End Role="Заказы" Type="Self.Заказы" Multiplicity="1" />
+          <End Role="Резервы" Type="Self.Резервы" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Заказы">
+              <PropertyRef Name="ID_Заказа" />
+            </Principal>
+            <Dependent Role="Резервы">
+              <PropertyRef Name="ID_Заказа" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__СоставЗак__ID_За__4D94879B">
+          <End Role="Заказы" Type="Self.Заказы" Multiplicity="1">
+            <OnDelete Action="Cascade" />
+          </End>
+          <End Role="СоставЗаказа" Type="Self.СоставЗаказа" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Заказы">
+              <PropertyRef Name="ID_Заказа" />
+            </Principal>
+            <Dependent Role="СоставЗаказа">
+              <PropertyRef Name="ID_Заказа" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Остатки__ID_Зоны__534D60F1">
+          <End Role="ЗоныСклада" Type="Self.ЗоныСклада" Multiplicity="1" />
+          <End Role="Остатки" Type="Self.Остатки" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="ЗоныСклада">
+              <PropertyRef Name="ID_Зоны" />
+            </Principal>
+            <Dependent Role="Остатки">
+              <PropertyRef Name="ID_Зоны" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Резервы__ID_Зоны__59FA5E80">
+          <End Role="ЗоныСклада" Type="Self.ЗоныСклада" Multiplicity="1" />
+          <End Role="Резервы" Type="Self.Резервы" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="ЗоныСклада">
+              <PropertyRef Name="ID_Зоны" />
+            </Principal>
+            <Dependent Role="Резервы">
+              <PropertyRef Name="ID_Зоны" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__ИсторияЗа__ID_Эт__66603565">
+          <End Role="ЭтапыЗаказа" Type="Self.ЭтапыЗаказа" Multiplicity="1" />
+          <End Role="ИсторияЗаказов" Type="Self.ИсторияЗаказов" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="ЭтапыЗаказа">
+              <PropertyRef Name="ID_Этапа" />
+            </Principal>
+            <Dependent Role="ИсторияЗаказов">
+              <PropertyRef Name="ID_Этапа" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Клиенты__ID_Стат__38996AB5">
+          <End Role="СтатусыКлиентов" Type="Self.СтатусыКлиентов" Multiplicity="1" />
+          <End Role="Клиенты" Type="Self.Клиенты" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="СтатусыКлиентов">
+              <PropertyRef Name="ID_Статуса" />
+            </Principal>
+            <Dependent Role="Клиенты">
+              <PropertyRef Name="ID_Статуса" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Клиенты__ID_Типа__37A5467C">
+          <End Role="ТипыКлиентов" Type="Self.ТипыКлиентов" Multiplicity="1" />
+          <End Role="Клиенты" Type="Self.Клиенты" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="ТипыКлиентов">
+              <PropertyRef Name="ID_ТипаКлиента" />
+            </Principal>
+            <Dependent Role="Клиенты">
+              <PropertyRef Name="ID_ТипаКлиента" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Номенклат__ID_По__3E52440B">
+          <End Role="Поставщики" Type="Self.Поставщики" Multiplicity="0..1" />
+          <End Role="Номенклатура" Type="Self.Номенклатура" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Поставщики">
+              <PropertyRef Name="ID_Поставщика" />
+            </Principal>
+            <Dependent Role="Номенклатура">
+              <PropertyRef Name="ID_Поставщика" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Остатки__ID_Запч__52593CB8">
+          <End Role="Номенклатура" Type="Self.Номенклатура" Multiplicity="1" />
+          <End Role="Остатки" Type="Self.Остатки" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Номенклатура">
+              <PropertyRef Name="ID_Запчасти" />
+            </Principal>
+            <Dependent Role="Остатки">
+              <PropertyRef Name="ID_Запчасти" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__Резервы__ID_Запч__5812160E">
+          <End Role="Номенклатура" Type="Self.Номенклатура" Multiplicity="1" />
+          <End Role="Резервы" Type="Self.Резервы" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Номенклатура">
+              <PropertyRef Name="ID_Запчасти" />
+            </Principal>
+            <Dependent Role="Резервы">
+              <PropertyRef Name="ID_Запчасти" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__СоставЗак__ID_За__4E88ABD4">
+          <End Role="Номенклатура" Type="Self.Номенклатура" Multiplicity="1" />
+          <End Role="СоставЗаказа" Type="Self.СоставЗаказа" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="Номенклатура">
+              <PropertyRef Name="ID_Запчасти" />
+            </Principal>
+            <Dependent Role="СоставЗаказа">
+              <PropertyRef Name="ID_Запчасти" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="ServiceBitDBEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" />
+          <EntitySet Name="ДвиженияТоваров" EntityType="Self.ДвиженияТоваров" />
+          <EntitySet Name="Документы" EntityType="Self.Документы" />
+          <EntitySet Name="Заказы" EntityType="Self.Заказы" />
+          <EntitySet Name="ЗоныСклада" EntityType="Self.ЗоныСклада" />
+          <EntitySet Name="ИсторияЗаказов" EntityType="Self.ИсторияЗаказов" />
+          <EntitySet Name="Клиенты" EntityType="Self.Клиенты" />
+          <EntitySet Name="Номенклатура" EntityType="Self.Номенклатура" />
+          <EntitySet Name="Остатки" EntityType="Self.Остатки" />
+          <EntitySet Name="Поставщики" EntityType="Self.Поставщики" />
+          <EntitySet Name="Резервы" EntityType="Self.Резервы" />
+          <EntitySet Name="СоставЗаказа" EntityType="Self.СоставЗаказа" />
+          <EntitySet Name="СтатусыКлиентов" EntityType="Self.СтатусыКлиентов" />
+          <EntitySet Name="ТипыДокументов" EntityType="Self.ТипыДокументов" />
+          <EntitySet Name="ТипыЗаказов" EntityType="Self.ТипыЗаказов" />
+          <EntitySet Name="ТипыКлиентов" EntityType="Self.ТипыКлиентов" />
+          <EntitySet Name="ЭтапыЗаказа" EntityType="Self.ЭтапыЗаказа" />
+          <AssociationSet Name="FK__ДвиженияТ__ID_До__628FA481" Association="Self.FK__ДвиженияТ__ID_До__628FA481">
+            <End Role="Документы" EntitySet="Документы" />
+            <End Role="ДвиженияТоваров" EntitySet="ДвиженияТоваров" />
+          </AssociationSet>
+          <AssociationSet Name="FK__ДвиженияТ__ID_За__5FB337D6" Association="Self.FK__ДвиженияТ__ID_За__5FB337D6">
+            <End Role="Номенклатура" EntitySet="Номенклатура" />
+            <End Role="ДвиженияТоваров" EntitySet="ДвиженияТоваров" />
+          </AssociationSet>
+          <AssociationSet Name="FK__ДвиженияТ__ID_Зо__60A75C0F" Association="Self.FK__ДвиженияТ__ID_Зо__60A75C0F">
+            <End Role="ЗоныСклада" EntitySet="ЗоныСклада" />
+            <End Role="ДвиженияТоваров" EntitySet="ДвиженияТоваров" />
+          </AssociationSet>
+          <AssociationSet Name="FK__ДвиженияТ__ID_Зо__619B8048" Association="Self.FK__ДвиженияТ__ID_Зо__619B8048">
+            <End Role="ЗоныСклада" EntitySet="ЗоныСклада" />
+            <End Role="ДвиженияТоваров" EntitySet="ДвиженияТоваров" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Документы__ID_Кл__4316F928" Association="Self.FK__Документы__ID_Кл__4316F928">
+            <End Role="Клиенты" EntitySet="Клиенты" />
+            <End Role="Документы" EntitySet="Документы" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Документы__ID_Ти__4222D4EF" Association="Self.FK__Документы__ID_Ти__4222D4EF">
+            <End Role="ТипыДокументов" EntitySet="ТипыДокументов" />
+            <End Role="Документы" EntitySet="Документы" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Заказы__ID_Докум__4AB81AF0" Association="Self.FK__Заказы__ID_Докум__4AB81AF0">
+            <End Role="Документы" EntitySet="Документы" />
+            <End Role="Заказы" EntitySet="Заказы" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Заказы__ID_Клиен__47DBAE45" Association="Self.FK__Заказы__ID_Клиен__47DBAE45">
+            <End Role="Клиенты" EntitySet="Клиенты" />
+            <End Role="Заказы" EntitySet="Заказы" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Заказы__ID_Текущ__49C3F6B7" Association="Self.FK__Заказы__ID_Текущ__49C3F6B7">
+            <End Role="ЭтапыЗаказа" EntitySet="ЭтапыЗаказа" />
+            <End Role="Заказы" EntitySet="Заказы" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Заказы__ID_ТипаЗ__48CFD27E" Association="Self.FK__Заказы__ID_ТипаЗ__48CFD27E">
+            <End Role="ТипыЗаказов" EntitySet="ТипыЗаказов" />
+            <End Role="Заказы" EntitySet="Заказы" />
+          </AssociationSet>
+          <AssociationSet Name="FK__ИсторияЗа__ID_За__656C112C" Association="Self.FK__ИсторияЗа__ID_За__656C112C">
+            <End Role="Заказы" EntitySet="Заказы" />
+            <End Role="ИсторияЗаказов" EntitySet="ИсторияЗаказов" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Резервы__ID_Зака__571DF1D5" Association="Self.FK__Резервы__ID_Зака__571DF1D5">
+            <End Role="Заказы" EntitySet="Заказы" />
+            <End Role="Резервы" EntitySet="Резервы" />
+          </AssociationSet>
+          <AssociationSet Name="FK__СоставЗак__ID_За__4D94879B" Association="Self.FK__СоставЗак__ID_За__4D94879B">
+            <End Role="Заказы" EntitySet="Заказы" />
+            <End Role="СоставЗаказа" EntitySet="СоставЗаказа" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Остатки__ID_Зоны__534D60F1" Association="Self.FK__Остатки__ID_Зоны__534D60F1">
+            <End Role="ЗоныСклада" EntitySet="ЗоныСклада" />
+            <End Role="Остатки" EntitySet="Остатки" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Резервы__ID_Зоны__59FA5E80" Association="Self.FK__Резервы__ID_Зоны__59FA5E80">
+            <End Role="ЗоныСклада" EntitySet="ЗоныСклада" />
+            <End Role="Резервы" EntitySet="Резервы" />
+          </AssociationSet>
+          <AssociationSet Name="FK__ИсторияЗа__ID_Эт__66603565" Association="Self.FK__ИсторияЗа__ID_Эт__66603565">
+            <End Role="ЭтапыЗаказа" EntitySet="ЭтапыЗаказа" />
+            <End Role="ИсторияЗаказов" EntitySet="ИсторияЗаказов" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Клиенты__ID_Стат__38996AB5" Association="Self.FK__Клиенты__ID_Стат__38996AB5">
+            <End Role="СтатусыКлиентов" EntitySet="СтатусыКлиентов" />
+            <End Role="Клиенты" EntitySet="Клиенты" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Клиенты__ID_Типа__37A5467C" Association="Self.FK__Клиенты__ID_Типа__37A5467C">
+            <End Role="ТипыКлиентов" EntitySet="ТипыКлиентов" />
+            <End Role="Клиенты" EntitySet="Клиенты" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Номенклат__ID_По__3E52440B" Association="Self.FK__Номенклат__ID_По__3E52440B">
+            <End Role="Поставщики" EntitySet="Поставщики" />
+            <End Role="Номенклатура" EntitySet="Номенклатура" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Остатки__ID_Запч__52593CB8" Association="Self.FK__Остатки__ID_Запч__52593CB8">
+            <End Role="Номенклатура" EntitySet="Номенклатура" />
+            <End Role="Остатки" EntitySet="Остатки" />
+          </AssociationSet>
+          <AssociationSet Name="FK__Резервы__ID_Запч__5812160E" Association="Self.FK__Резервы__ID_Запч__5812160E">
+            <End Role="Номенклатура" EntitySet="Номенклатура" />
+            <End Role="Резервы" EntitySet="Резервы" />
+          </AssociationSet>
+          <AssociationSet Name="FK__СоставЗак__ID_За__4E88ABD4" Association="Self.FK__СоставЗак__ID_За__4E88ABD4">
+            <End Role="Номенклатура" EntitySet="Номенклатура" />
+            <End Role="СоставЗаказа" EntitySet="СоставЗаказа" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="Хранилище ServiceBitDBModelContainer" CdmEntityContainer="ServiceBitDBEntities">
+          <EntitySetMapping Name="sysdiagrams">
+            <EntityTypeMapping TypeName="ServiceBitDBModel.sysdiagrams">
+              <MappingFragment StoreEntitySet="sysdiagrams">
+                <ScalarProperty Name="name" ColumnName="name" />
+                <ScalarProperty Name="principal_id" ColumnName="principal_id" />
+                <ScalarProperty Name="diagram_id" ColumnName="diagram_id" />
+                <ScalarProperty Name="version" ColumnName="version" />
+                <ScalarProperty Name="definition" ColumnName="definition" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="ДвиженияТоваров">
+            <EntityTypeMapping TypeName="ServiceBitDBModel.ДвиженияТоваров">
+              <MappingFragment StoreEntitySet="ДвиженияТоваров">
+                <ScalarProperty Name="ID_Движения" ColumnName="ID_Движения" />
+                <ScalarProperty Name="ДатаДвижения" ColumnName="ДатаДвижения" />
+                <ScalarProperty Name="ТипДвижения" ColumnName="ТипДвижения" />
+                <ScalarProperty Name="ID_Запчасти" ColumnName="ID_Запчасти" />
+                <ScalarProperty Name="Количество" ColumnName="Количество" />
+                <ScalarProperty Name="ID_ЗоныОткуда" ColumnName="ID_ЗоныОткуда" />
+                <ScalarProperty Name="ID_ЗоныКуда" ColumnName="ID_ЗоныКуда" />
+                <ScalarProperty Name="ID_Документа" ColumnName="ID_Документа" />
+                <ScalarProperty Name="Комментарий" ColumnName="Комментарий" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Документы">
+            <EntityTypeMapping TypeName="ServiceBitDBModel.Документы">
+              <MappingFragment StoreEntitySet="Документы">
+                <ScalarProperty Name="ID_Документа" ColumnName="ID_Документа" />
+                <ScalarProperty Name="НомерДокумента" ColumnName="НомерДокумента" />
+                <ScalarProperty Name="ДатаСоздания" ColumnName="ДатаСоздания" />
+                <ScalarProperty Name="ID_ТипаДокумента" ColumnName="ID_ТипаДокумента" />
+                <ScalarProperty Name="ID_Клиента" ColumnName="ID_Клиента" />
+                <ScalarProperty Name="СуммаДокумента" ColumnName="СуммаДокумента" />
+                <ScalarProperty Name="Комментарий" ColumnName="Комментарий" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Заказы">
+            <EntityTypeMapping TypeName="ServiceBitDBModel.Заказы">
+              <MappingFragment StoreEntitySet="Заказы">
+                <ScalarProperty Name="ID_Заказа" ColumnName="ID_Заказа" />
+                <ScalarProperty Name="НомерЗаказа" ColumnName="НомерЗаказа" />
+                <ScalarProperty Name="ДатаСоздания" ColumnName="ДатаСоздания" />
+                <ScalarProperty Name="ID_Клиента" ColumnName="ID_Клиента" />
+                <ScalarProperty Name="ID_ТипаЗаказа" ColumnName="ID_ТипаЗаказа" />
+                <ScalarProperty Name="ID_ТекущегоЭтапа" ColumnName="ID_ТекущегоЭтапа" />
+                <ScalarProperty Name="ID_ДокументаОснования" ColumnName="ID_ДокументаОснования" />
+                <ScalarProperty Name="ОбщаяСумма" ColumnName="ОбщаяСумма" />
+                <ScalarProperty Name="Примечание" ColumnName="Примечание" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="ЗоныСклада">
+            <EntityTypeMapping TypeName="ServiceBitDBModel.ЗоныСклада">
+              <MappingFragment StoreEntitySet="ЗоныСклада">
+                <ScalarProperty Name="ID_Зоны" ColumnName="ID_Зоны" />
+                <ScalarProperty Name="Наименование" ColumnName="Наименование" />
+                <ScalarProperty Name="Описание" ColumnName="Описание" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="ИсторияЗаказов">
+            <EntityTypeMapping TypeName="ServiceBitDBModel.ИсторияЗаказов">
+              <MappingFragment StoreEntitySet="ИсторияЗаказов">
+                <ScalarProperty Name="ID_Записи" ColumnName="ID_Записи" />
+                <ScalarProperty Name="ID_Заказа" ColumnName="ID_Заказа" />
+                <ScalarProperty Name="ID_Этапа" ColumnName="ID_Этапа" />
+                <ScalarProperty Name="ДатаСменыЭтапа" ColumnName="ДатаСменыЭтапа" />
+                <ScalarProperty Name="Пользователь" ColumnName="Пользователь" />
+                <ScalarProperty Name="Комментарий" ColumnName="Комментарий" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Клиенты">
+            <EntityTypeMapping TypeName="ServiceBitDBModel.Клиенты">
+              <MappingFragment StoreEntitySet="Клиенты">
+                <ScalarProperty Name="ID_Клиента" ColumnName="ID_Клиента" />
+                <ScalarProperty Name="НаименованиеОрганизации" ColumnName="НаименованиеОрганизации" />
+                <ScalarProperty Name="ФИО" ColumnName="ФИО" />
+                <ScalarProperty Name="Телефон" ColumnName="Телефон" />
+                <ScalarProperty Name="Email" ColumnName="Email" />
+                <ScalarProperty Name="Адрес" ColumnName="Адрес" />
+                <ScalarProperty Name="ID_ТипаКлиента" ColumnName="ID_ТипаКлиента" />
+                <ScalarProperty Name="ID_Статуса" ColumnName="ID_Статуса" />
+                <ScalarProperty Name="ДатаРегистрации" ColumnName="ДатаРегистрации" />
+                <ScalarProperty Name="Комментарий" ColumnName="Комментарий" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Номенклатура">
+            <EntityTypeMapping TypeName="ServiceBitDBModel.Номенклатура">
+              <MappingFragment StoreEntitySet="Номенклатура">
+                <ScalarProperty Name="ID_Запчасти" ColumnName="ID_Запчасти" />
+                <ScalarProperty Name="Артикул" ColumnName="Артикул" />
+                <ScalarProperty Name="Наименование" ColumnName="Наименование" />
+                <ScalarProperty Name="ЕдиницаИзмерения" ColumnName="ЕдиницаИзмерения" />
+                <ScalarProperty Name="ЦенаЗакупочная" ColumnName="ЦенаЗакупочная" />
+                <ScalarProperty Name="ЦенаРозничная" ColumnName="ЦенаРозничная" />
+                <ScalarProperty Name="МинимальныйОстаток" ColumnName="МинимальныйОстаток" />
+                <ScalarProperty Name="ID_Поставщика" ColumnName="ID_Поставщика" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Остатки">
+            <EntityTypeMapping TypeName="ServiceBitDBModel.Остатки">
+              <MappingFragment StoreEntitySet="Остатки">
+                <ScalarProperty Name="ID_Остатка" ColumnName="ID_Остатка" />
+                <ScalarProperty Name="ID_Запчасти" ColumnName="ID_Запчасти" />
+                <ScalarProperty Name="ID_Зоны" ColumnName="ID_Зоны" />
+                <ScalarProperty Name="КоличествоНаличии" ColumnName="КоличествоНаличии" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Поставщики">
+            <EntityTypeMapping TypeName="ServiceBitDBModel.Поставщики">
+              <MappingFragment StoreEntitySet="Поставщики">
+                <ScalarProperty Name="ID_Поставщика" ColumnName="ID_Поставщика" />
+                <ScalarProperty Name="Наименование" ColumnName="Наименование" />
+                <ScalarProperty Name="ИНН" ColumnName="ИНН" />
+                <ScalarProperty Name="КонтактноеЛицо" ColumnName="КонтактноеЛицо" />
+                <ScalarProperty Name="Телефон" ColumnName="Телефон" />
+                <ScalarProperty Name="Email" ColumnName="Email" />
+                <ScalarProperty Name="Адрес" ColumnName="Адрес" />
+                <ScalarProperty Name="УсловияПоставки" ColumnName="УсловияПоставки" />
+                <ScalarProperty Name="УсловияХранения" ColumnName="УсловияХранения" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Резервы">
+            <EntityTypeMapping TypeName="ServiceBitDBModel.Резервы">
+              <MappingFragment StoreEntitySet="Резервы">
+                <ScalarProperty Name="ID_Резерва" ColumnName="ID_Резерва" />
+                <ScalarProperty Name="ID_Заказа" ColumnName="ID_Заказа" />
+                <ScalarProperty Name="ID_Запчасти" ColumnName="ID_Запчасти" />
+                <ScalarProperty Name="КоличествоРезерв" ColumnName="КоличествоРезерв" />
+                <ScalarProperty Name="ID_Зоны" ColumnName="ID_Зоны" />
+                <ScalarProperty Name="ДатаРезерва" ColumnName="ДатаРезерва" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="СоставЗаказа">
+            <EntityTypeMapping TypeName="ServiceBitDBModel.СоставЗаказа">
+              <MappingFragment StoreEntitySet="СоставЗаказа">
+                <ScalarProperty Name="ID_Состава" ColumnName="ID_Состава" />
+                <ScalarProperty Name="ID_Заказа" ColumnName="ID_Заказа" />
+                <ScalarProperty Name="ID_Запчасти" ColumnName="ID_Запчасти" />
+                <ScalarProperty Name="Количество" ColumnName="Количество" />
+                <ScalarProperty Name="ЦенаФиксация" ColumnName="ЦенаФиксация" />
+                <ScalarProperty Name="Сумма" ColumnName="Сумма" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="СтатусыКлиентов">
+            <EntityTypeMapping TypeName="ServiceBitDBModel.СтатусыКлиентов">
+              <MappingFragment StoreEntitySet="СтатусыКлиентов">
+                <ScalarProperty Name="ID_Статуса" ColumnName="ID_Статуса" />
+                <ScalarProperty Name="Наименование" ColumnName="Наименование" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="ТипыДокументов">
+            <EntityTypeMapping TypeName="ServiceBitDBModel.ТипыДокументов">
+              <MappingFragment StoreEntitySet="ТипыДокументов">
+                <ScalarProperty Name="ID_ТипаДокумента" ColumnName="ID_ТипаДокумента" />
+                <ScalarProperty Name="Наименование" ColumnName="Наименование" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="ТипыЗаказов">
+            <EntityTypeMapping TypeName="ServiceBitDBModel.ТипыЗаказов">
+              <MappingFragment StoreEntitySet="ТипыЗаказов">
+                <ScalarProperty Name="ID_ТипаЗаказа" ColumnName="ID_ТипаЗаказа" />
+                <ScalarProperty Name="Наименование" ColumnName="Наименование" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="ТипыКлиентов">
+            <EntityTypeMapping TypeName="ServiceBitDBModel.ТипыКлиентов">
+              <MappingFragment StoreEntitySet="ТипыКлиентов">
+                <ScalarProperty Name="ID_ТипаКлиента" ColumnName="ID_ТипаКлиента" />
+                <ScalarProperty Name="Наименование" ColumnName="Наименование" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="ЭтапыЗаказа">
+            <EntityTypeMapping TypeName="ServiceBitDBModel.ЭтапыЗаказа">
+              <MappingFragment StoreEntitySet="ЭтапыЗаказа">
+                <ScalarProperty Name="ID_Этапа" ColumnName="ID_Этапа" />
+                <ScalarProperty Name="Наименование" ColumnName="Наименование" />
+                <ScalarProperty Name="ПорядковыйНомер" ColumnName="ПорядковыйНомер" />
+                <ScalarProperty Name="Описание" ColumnName="Описание" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="false" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="true" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="Нет" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

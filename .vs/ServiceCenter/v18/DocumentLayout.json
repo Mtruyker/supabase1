@@ -1,0 +1,375 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kab\\Desktop\\ServiceCenter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|c:\\users\\kab\\desktop\\servicecenter\\pages\\warehousepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:pages\\warehousepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\kab\\Desktop\\ServiceCenter\\pages\\warehousepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:pages\\warehousepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\kab\\Desktop\\ServiceCenter\\pages\\reportspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:pages\\reportspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\kab\\Desktop\\ServiceCenter\\pages\\clientspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:pages\\clientspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\kab\\Desktop\\ServiceCenter\\pages\\clientspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:pages\\clientspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\kab\\Desktop\\ServiceCenter\\pages\\reportspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:pages\\reportspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\kab\\Desktop\\ServiceCenter\\pages\\partspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:pages\\partspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\kab\\Desktop\\ServiceCenter\\pages\\supplierspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:pages\\supplierspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\kab\\Desktop\\ServiceCenter\\windows\\orderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\orderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\kab\\Desktop\\ServiceCenter\\pages\\orderspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:pages\\orderspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\kab\\Desktop\\ServiceCenter\\pages\\orderspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:pages\\orderspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\kab\\Desktop\\ServiceCenter\\windows\\orderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\orderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\kab\\Desktop\\ServiceCenter\\windows\\editordertypewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\editordertypewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\kab\\Desktop\\ServiceCenter\\windows\\editorderstagewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\editorderstagewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\kab\\Desktop\\ServiceCenter\\windows\\orderstageswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\orderstageswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\kab\\Desktop\\ServiceCenter\\windows\\orderstageswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\orderstageswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\kab\\Desktop\\ServiceCenter\\windows\\editordertypewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\editordertypewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\kab\\Desktop\\ServiceCenter\\windows\\partwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\partwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\kab\\Desktop\\ServiceCenter\\windows\\partwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\partwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\kab\\Desktop\\ServiceCenter\\windows\\selectpartwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\selectpartwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\kab\\Desktop\\ServiceCenter\\windows\\supplierwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\supplierwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WarehousePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Pages\\WarehousePage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\WarehousePage.xaml.cs",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Pages\\WarehousePage.xaml.cs",
+              "RelativeToolTip": "Pages\\WarehousePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:37:13.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReportsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Pages\\ReportsPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\ReportsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Pages\\ReportsPage.xaml.cs",
+              "RelativeToolTip": "Pages\\ReportsPage.xaml.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAwwJIAAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAH1SURBVDhP3ZG/axNhGMe/7\u002BXea8z1TWsil9zFiyFFkRJLJsFUCoezIeDg5ODi4CQ42D/AwaWLCO7d3JIQBHHolCxdHCTYFDNI7oc5ohJj7kKu7zlojlYpiqMfeOF93\u002B/Dh\u002BfhIfjJ49ZBOS4Jr3JsSaACbqWnescwSLDIT4Pg/l4ZAG5eWb109fzy89eHX5JGke2ts2/PXu4\u002B/TCdTgEAmqahVqsFAN4ZhhGJRQj8AQC0\u002B\u002BPU52mQOBh64tpZ6Xp5Jcjn83nP933MZjOEYQjXdceapm13Op03lUrF\u002B9HBw7YCAI8qK6VCWn6xu\u002B\u002Beu3dNwdaFJRx5X8E5h23baDQa8H2fV6vVw2QyeXc\u002Bn\u002B8bhhEI2NkcYmdzmF2mn4KjgG/fyGGrkEBCBGRZBmMMsiyDc47RaCQ0m82Lpmk\u002BAXAZAITFLAVYWBM\u002BYkOJ4UyMg3O\u002BiEApRSaTgaqqiMfjQrvdTtbrdREAYouibHo161qDOxuldVkUo28AgCRJ0HUdpVIJxWIRvV7PsSyr0e12nagDy7IwGAwQBL9vjlIKRVGQy\u002BWgqioopVEWCQAgDMPjz7/ihOBf\u002BN8EhBDYtg3TNE89juOc2JS4uDDGPELI21arlSaERAW/wjnHZDLpMcY8HBfouv7etu3b/X7/j2OlUqlA1/UxAHwH\u002BgjDd6w0k2AAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-03-05T06:37:13.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReportsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Pages\\ReportsPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\ReportsPage.xaml",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Pages\\ReportsPage.xaml",
+              "RelativeToolTip": "Pages\\ReportsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-05T06:37:13.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WarehousePage.xaml",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Pages\\WarehousePage.xaml",
+              "RelativeDocumentMoniker": "Pages\\WarehousePage.xaml",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Pages\\WarehousePage.xaml",
+              "RelativeToolTip": "Pages\\WarehousePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-05T06:37:14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClientsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Pages\\ClientsPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\ClientsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Pages\\ClientsPage.xaml.cs",
+              "RelativeToolTip": "Pages\\ClientsPage.xaml.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAqwJIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:37:14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClientsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Pages\\ClientsPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\ClientsPage.xaml",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Pages\\ClientsPage.xaml",
+              "RelativeToolTip": "Pages\\ClientsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-05T06:37:14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SuppliersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Pages\\SuppliersPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\SuppliersPage.xaml",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Pages\\SuppliersPage.xaml",
+              "RelativeToolTip": "Pages\\SuppliersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-05T06:37:14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PartsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Pages\\PartsPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\PartsPage.xaml",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Pages\\PartsPage.xaml",
+              "RelativeToolTip": "Pages\\PartsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-05T06:37:14.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EditOrderTypeWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\EditOrderTypeWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Windows\\EditOrderTypeWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\EditOrderTypeWindow.xaml.cs",
+              "RelativeToolTip": "Windows\\EditOrderTypeWindow.xaml.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAqwEkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:37:14.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\OrderWindow.xaml",
+              "RelativeDocumentMoniker": "Windows\\OrderWindow.xaml",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\OrderWindow.xaml",
+              "RelativeToolTip": "Windows\\OrderWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-05T06:37:14.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrdersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Pages\\OrdersPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\OrdersPage.xaml",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Pages\\OrdersPage.xaml",
+              "RelativeToolTip": "Pages\\OrdersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-05T06:37:14.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\OrderWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Windows\\OrderWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\OrderWindow.xaml.cs",
+              "RelativeToolTip": "Windows\\OrderWindow.xaml.cs",
+              "ViewState": "AgIAAGYBAAAAAAAAAAAqwG8BAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:37:14.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrdersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Pages\\OrdersPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\OrdersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Pages\\OrdersPage.xaml.cs",
+              "RelativeToolTip": "Pages\\OrdersPage.xaml.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAD8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:37:14.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SelectPartWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\SelectPartWindow.xaml",
+              "RelativeDocumentMoniker": "Windows\\SelectPartWindow.xaml",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\SelectPartWindow.xaml",
+              "RelativeToolTip": "Windows\\SelectPartWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-05T06:37:14.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SupplierWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\SupplierWindow.xaml",
+              "RelativeDocumentMoniker": "Windows\\SupplierWindow.xaml",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\SupplierWindow.xaml",
+              "RelativeToolTip": "Windows\\SupplierWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-05T06:37:14.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrderStagesWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\OrderStagesWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Windows\\OrderStagesWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\OrderStagesWindow.xaml.cs",
+              "RelativeToolTip": "Windows\\OrderStagesWindow.xaml.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAHcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:37:14.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EditOrderTypeWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\EditOrderTypeWindow.xaml",
+              "RelativeDocumentMoniker": "Windows\\EditOrderTypeWindow.xaml",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\EditOrderTypeWindow.xaml",
+              "RelativeToolTip": "Windows\\EditOrderTypeWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-05T06:37:14.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EditOrderStageWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\EditOrderStageWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Windows\\EditOrderStageWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\EditOrderStageWindow.xaml.cs",
+              "RelativeToolTip": "Windows\\EditOrderStageWindow.xaml.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAqwEkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:37:14.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderStagesWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\OrderStagesWindow.xaml",
+              "RelativeDocumentMoniker": "Windows\\OrderStagesWindow.xaml",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\OrderStagesWindow.xaml",
+              "RelativeToolTip": "Windows\\OrderStagesWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-05T06:37:14.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PartWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\PartWindow.xaml",
+              "RelativeDocumentMoniker": "Windows\\PartWindow.xaml",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\PartWindow.xaml",
+              "RelativeToolTip": "Windows\\PartWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-05T06:37:14.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PartWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\PartWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Windows\\PartWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\kab\\Desktop\\ServiceCenter\\Windows\\PartWindow.xaml.cs",
+              "RelativeToolTip": "Windows\\PartWindow.xaml.cs",
+              "ViewState": "AgIAAHYBAAAAAAAAAAAqwIUBAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T06:37:14.002Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 5,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

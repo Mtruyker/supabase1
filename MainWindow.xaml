@@ -1,0 +1,130 @@
+﻿<Window x:Class="ServiceCenter.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Сервис Бит - АИС управления заказами и складом"
+        Height="800" Width="1300"
+        WindowStartupLocation="CenterScreen"
+        Background="{StaticResource LightGray}"
+        WindowState="Normal">
+
+    <Window.Resources>
+        <Style x:Key="ModernNavButton" TargetType="Button" BasedOn="{StaticResource NavButtonStyle}">
+            <Setter Property="Height" Value="50"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Padding" Value="20,0"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="250"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Левая панель навигации (современный дизайн) -->
+        <Border Grid.Column="0" Background="{StaticResource PrimaryRed}">
+            <StackPanel VerticalAlignment="Top" Margin="0">
+                <!-- Логотип и название компании -->
+                <Border Background="#8B0000" Padding="20,30">
+                    <StackPanel>
+                        <Image Source="logo.png" Height="80" Margin="0,0,0,15" 
+                               RenderOptions.BitmapScalingMode="HighQuality"/>
+                        <TextBlock Text="СЕРВИС БИТ" 
+                                   FontSize="22" 
+                                   FontWeight="Bold" 
+                                   Foreground="White" 
+                                   HorizontalAlignment="Center"/>
+                        <TextBlock Text="Управление сервисным центром" 
+                                   FontSize="12" 
+                                   Foreground="#FFE0E0E0" 
+                                   HorizontalAlignment="Center" 
+                                   Margin="0,5,0,0"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Меню навигации с иконками (текстовые) -->
+                <StackPanel Margin="0,20,0,0">
+                    <Button x:Name="BtnClients" 
+                            Style="{StaticResource ModernNavButton}"
+                            Tag="Clients">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="👥" FontSize="18" Margin="0,0,10,0"/>
+                            <TextBlock Text="Клиенты"/>
+                        </StackPanel>
+                    </Button>
+
+                    <Button x:Name="BtnOrders" 
+                            Style="{StaticResource ModernNavButton}"
+                            Tag="Orders">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="📋" FontSize="18" Margin="0,0,10,0"/>
+                            <TextBlock Text="Заказы"/>
+                        </StackPanel>
+                    </Button>
+
+                    <Button x:Name="BtnParts" 
+                            Style="{StaticResource ModernNavButton}"
+                            Tag="Parts">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="🔧" FontSize="18" Margin="0,0,10,0"/>
+                            <TextBlock Text="Номенклатура"/>
+                        </StackPanel>
+                    </Button>
+
+                    <Button x:Name="BtnWarehouse" 
+                            Style="{StaticResource ModernNavButton}"
+                            Tag="Warehouse">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="📦" FontSize="18" Margin="0,0,10,0"/>
+                            <TextBlock Text="Склад"/>
+                        </StackPanel>
+                    </Button>
+
+                    <Button x:Name="BtnSuppliers" 
+                            Style="{StaticResource ModernNavButton}"
+                            Tag="Suppliers">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="🚚" FontSize="18" Margin="0,0,10,0"/>
+                            <TextBlock Text="Поставщики"/>
+                        </StackPanel>
+                    </Button>
+
+                    <Button x:Name="BtnReports" 
+                            Style="{StaticResource ModernNavButton}"
+                            Tag="Reports">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="📊" FontSize="18" Margin="0,0,10,0"/>
+                            <TextBlock Text="Отчеты"/>
+                        </StackPanel>
+                    </Button>
+                </StackPanel>
+
+                <Separator Background="White" Margin="20,20" Opacity="0.3"/>
+
+                <!-- Нижняя панель -->
+                <StackPanel VerticalAlignment="Bottom" Margin="20">
+                    <Button x:Name="BtnExit" 
+                            Style="{StaticResource ModernNavButton}" 
+                            Background="Transparent"
+                            Tag="Exit">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="🚪" FontSize="18" Margin="0,0,10,0"/>
+                            <TextBlock Text="Выход"/>
+                        </StackPanel>
+                    </Button>
+
+                    <TextBlock Text="Версия 1.0.0" 
+                               FontSize="10" 
+                               Foreground="#FFE0E0E0" 
+                               HorizontalAlignment="Center" 
+                               Margin="0,20,0,10"/>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+
+        <!-- Основная область контента -->
+        <Border Grid.Column="1" Background="{StaticResource White}" Margin="10">
+            <Frame x:Name="MainFrame" NavigationUIVisibility="Hidden"/>
+        </Border>
+    </Grid>
+</Window>

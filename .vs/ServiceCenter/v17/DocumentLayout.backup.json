@@ -1,0 +1,348 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\helsh\\source\\repos\\ServiceCenter\\pages\\warehousepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:pages\\warehousepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\helsh\\source\\repos\\ServiceCenter\\pages\\warehousepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:pages\\warehousepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|c:\\users\\helsh\\source\\repos\\servicecenter\\pages\\reportspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:pages\\reportspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\helsh\\source\\repos\\ServiceCenter\\pages\\clientspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:pages\\clientspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\helsh\\source\\repos\\ServiceCenter\\pages\\clientspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:pages\\clientspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\helsh\\source\\repos\\ServiceCenter\\pages\\reportspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:pages\\reportspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\helsh\\source\\repos\\ServiceCenter\\pages\\partspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:pages\\partspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\helsh\\source\\repos\\ServiceCenter\\pages\\supplierspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:pages\\supplierspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\helsh\\source\\repos\\ServiceCenter\\windows\\orderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\orderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\helsh\\source\\repos\\ServiceCenter\\pages\\orderspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:pages\\orderspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\helsh\\source\\repos\\ServiceCenter\\pages\\orderspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:pages\\orderspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\helsh\\source\\repos\\ServiceCenter\\windows\\orderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\orderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\helsh\\source\\repos\\ServiceCenter\\windows\\editordertypewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\editordertypewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\helsh\\source\\repos\\ServiceCenter\\windows\\editorderstagewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\editorderstagewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\helsh\\source\\repos\\ServiceCenter\\windows\\orderstageswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\orderstageswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\helsh\\source\\repos\\ServiceCenter\\windows\\orderstageswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\orderstageswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\helsh\\source\\repos\\ServiceCenter\\windows\\editordertypewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\editordertypewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\helsh\\source\\repos\\ServiceCenter\\windows\\partwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\partwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\helsh\\source\\repos\\ServiceCenter\\windows\\partwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\partwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\helsh\\source\\repos\\ServiceCenter\\windows\\selectpartwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\selectpartwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|C:\\Users\\helsh\\source\\repos\\ServiceCenter\\windows\\supplierwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5ED5FD7F-89FF-4DAC-85DD-7AD9087AAEE6}|ServiceCenter.csproj|solutionrelative:windows\\supplierwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WarehousePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Pages\\WarehousePage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\WarehousePage.xaml.cs",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Pages\\WarehousePage.xaml.cs*",
+              "RelativeToolTip": "Pages\\WarehousePage.xaml.cs*",
+              "ViewState": "AgIAAO0AAAAAAAAAAAAqwBgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:11:47.701Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReportsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Pages\\ReportsPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\ReportsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Pages\\ReportsPage.xaml.cs",
+              "RelativeToolTip": "Pages\\ReportsPage.xaml.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAwwJIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:13:11.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReportsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Pages\\ReportsPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\ReportsPage.xaml",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Pages\\ReportsPage.xaml",
+              "RelativeToolTip": "Pages\\ReportsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-22T18:15:49.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WarehousePage.xaml",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Pages\\WarehousePage.xaml",
+              "RelativeDocumentMoniker": "Pages\\WarehousePage.xaml",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Pages\\WarehousePage.xaml",
+              "RelativeToolTip": "Pages\\WarehousePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-22T18:08:03.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClientsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Pages\\ClientsPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\ClientsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Pages\\ClientsPage.xaml.cs",
+              "RelativeToolTip": "Pages\\ClientsPage.xaml.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAqwJIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:16:17.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClientsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Pages\\ClientsPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\ClientsPage.xaml",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Pages\\ClientsPage.xaml",
+              "RelativeToolTip": "Pages\\ClientsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T14:16:11.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SuppliersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Pages\\SuppliersPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\SuppliersPage.xaml",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Pages\\SuppliersPage.xaml",
+              "RelativeToolTip": "Pages\\SuppliersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-22T18:08:07.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PartsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Pages\\PartsPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\PartsPage.xaml",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Pages\\PartsPage.xaml",
+              "RelativeToolTip": "Pages\\PartsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-22T18:15:52.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EditOrderTypeWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\EditOrderTypeWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Windows\\EditOrderTypeWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\EditOrderTypeWindow.xaml.cs",
+              "RelativeToolTip": "Windows\\EditOrderTypeWindow.xaml.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAqwEkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T12:21:04.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\OrderWindow.xaml",
+              "RelativeDocumentMoniker": "Windows\\OrderWindow.xaml",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\OrderWindow.xaml",
+              "RelativeToolTip": "Windows\\OrderWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-24T12:11:10.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrdersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Pages\\OrdersPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\OrdersPage.xaml",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Pages\\OrdersPage.xaml",
+              "RelativeToolTip": "Pages\\OrdersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T12:49:28.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\OrderWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Windows\\OrderWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\OrderWindow.xaml.cs",
+              "RelativeToolTip": "Windows\\OrderWindow.xaml.cs",
+              "ViewState": "AgIAAGYBAAAAAAAAAAAqwG8BAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T12:35:22.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrdersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Pages\\OrdersPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\OrdersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Pages\\OrdersPage.xaml.cs",
+              "RelativeToolTip": "Pages\\OrdersPage.xaml.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAD8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T12:49:46.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SelectPartWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\SelectPartWindow.xaml",
+              "RelativeDocumentMoniker": "Windows\\SelectPartWindow.xaml",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\SelectPartWindow.xaml",
+              "RelativeToolTip": "Windows\\SelectPartWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-22T18:25:57.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SupplierWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\SupplierWindow.xaml",
+              "RelativeDocumentMoniker": "Windows\\SupplierWindow.xaml",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\SupplierWindow.xaml",
+              "RelativeToolTip": "Windows\\SupplierWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-22T18:07:53.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrderStagesWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\OrderStagesWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Windows\\OrderStagesWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\OrderStagesWindow.xaml.cs",
+              "RelativeToolTip": "Windows\\OrderStagesWindow.xaml.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAHcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T12:21:49.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EditOrderTypeWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\EditOrderTypeWindow.xaml",
+              "RelativeDocumentMoniker": "Windows\\EditOrderTypeWindow.xaml",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\EditOrderTypeWindow.xaml",
+              "RelativeToolTip": "Windows\\EditOrderTypeWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-24T12:19:54.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EditOrderStageWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\EditOrderStageWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Windows\\EditOrderStageWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\EditOrderStageWindow.xaml.cs",
+              "RelativeToolTip": "Windows\\EditOrderStageWindow.xaml.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAqwEkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T12:22:43.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderStagesWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\OrderStagesWindow.xaml",
+              "RelativeDocumentMoniker": "Windows\\OrderStagesWindow.xaml",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\OrderStagesWindow.xaml",
+              "RelativeToolTip": "Windows\\OrderStagesWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-24T12:21:26.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PartWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\PartWindow.xaml",
+              "RelativeDocumentMoniker": "Windows\\PartWindow.xaml",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\PartWindow.xaml",
+              "RelativeToolTip": "Windows\\PartWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-22T18:07:47.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PartWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\PartWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Windows\\PartWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\helsh\\source\\repos\\ServiceCenter\\Windows\\PartWindow.xaml.cs",
+              "RelativeToolTip": "Windows\\PartWindow.xaml.cs",
+              "ViewState": "AgIAAHYBAAAAAAAAAAAqwIUBAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T18:16:31.69Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

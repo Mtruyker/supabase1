@@ -1,0 +1,18 @@
+﻿[2026-04-20 12:50:42] OnStartup: begin
+[2026-04-20 12:50:42] OnStartup: after base
+[2026-04-20 12:50:42] OnStartup: handlers attached
+[2026-04-20 12:52:32] OnStartup: begin
+[2026-04-20 12:52:32] OnStartup: after base
+[2026-04-20 12:52:32] OnStartup: handlers attached
+[2026-04-20 12:52:34] OnStartup: MainWindow created
+[2026-04-20 12:52:34] OnStartup: MainWindow shown
+[2026-04-20 12:52:34] OnStartup: MainWindow activated
+[2026-04-20 13:04:12] OnStartup: begin
+[2026-04-20 13:04:12] OnStartup: after base
+[2026-04-20 13:04:12] OnStartup: handlers attached
+[2026-04-20 13:04:14] OnStartup: MainWindow created
+[2026-04-20 13:04:14] OnStartup: MainWindow shown
+[2026-04-20 13:04:14] OnStartup: MainWindow activated
+[2026-04-20 13:05:46] OnStartup: begin
+[2026-04-20 13:05:46] OnStartup: after base
+[2026-04-20 13:05:46] OnStartup: handlers attached

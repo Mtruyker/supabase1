@@ -1,0 +1,67 @@
+﻿<Window x:Class="ServiceCenter.Windows.OrderStagesWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Этапы заказа" Height="450" Width="500"
+        WindowStartupLocation="CenterOwner"
+        Background="{StaticResource White}"
+        ResizeMode="NoResize">
+
+    <Window.Resources>
+        <Color x:Key="PrimaryRedColor">#C62828</Color>
+        <Color x:Key="SuccessGreenColor">#2E7D32</Color>
+        <Color x:Key="WarningOrangeColor">#EF6C00</Color>
+        <Color x:Key="LightGrayColor">#F5F5F5</Color>
+        <Color x:Key="MediumGrayColor">#E0E0E0</Color>
+        <Color x:Key="DarkGrayColor">#757575</Color>
+        <Color x:Key="WhiteColor">#FFFFFF</Color>
+
+        <SolidColorBrush x:Key="PrimaryRed" Color="{StaticResource PrimaryRedColor}"/>
+        <SolidColorBrush x:Key="SuccessGreen" Color="{StaticResource SuccessGreenColor}"/>
+        <SolidColorBrush x:Key="WarningOrange" Color="{StaticResource WarningOrangeColor}"/>
+        <SolidColorBrush x:Key="LightGray" Color="{StaticResource LightGrayColor}"/>
+        <SolidColorBrush x:Key="MediumGray" Color="{StaticResource MediumGrayColor}"/>
+        <SolidColorBrush x:Key="DarkGray" Color="{StaticResource DarkGrayColor}"/>
+        <SolidColorBrush x:Key="White" Color="{StaticResource WhiteColor}"/>
+    </Window.Resources>
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <Border Grid.Row="0" Background="{StaticResource LightGray}" 
+                CornerRadius="5" Padding="15" Margin="0,0,0,20">
+            <TextBlock FontSize="24" FontWeight="Bold" 
+                       Foreground="{StaticResource PrimaryRed}"
+                       Text="ЭТАПЫ ЗАКАЗА"
+                       HorizontalAlignment="Center"/>
+        </Border>
+
+        <!-- Таблица этапов -->
+        <DataGrid x:Name="StagesGrid" Grid.Row="1" 
+                  Style="{StaticResource DataGridStyle}"
+                  AutoGenerateColumns="False"
+                  SelectionChanged="StagesGrid_SelectionChanged">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding ID_Этапа}" Width="50"/>
+                <DataGridTextColumn Header="Наименование" Binding="{Binding Наименование}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- Панель кнопок -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,20,0,0">
+            <Button x:Name="BtnAdd" Content="➕ Добавить" Style="{StaticResource ActionButtonStyle}" 
+                    Width="100" Height="35" Click="BtnAdd_Click"/>
+            <Button x:Name="BtnEdit" Content="✏️ Изменить" Style="{StaticResource ActionButtonStyle}" 
+                    Width="100" Height="35" Click="BtnEdit_Click" IsEnabled="False"/>
+            <Button x:Name="BtnDelete" Content="🗑️ Удалить" Style="{StaticResource ActionButtonStyle}" 
+                    Width="100" Height="35" Click="BtnDelete_Click" IsEnabled="False"
+                    Background="{StaticResource WarningOrange}"/>
+            <Button x:Name="BtnClose" Content="❌ Закрыть" Style="{StaticResource ActionButtonStyle}" 
+                    Width="100" Height="35" Background="{StaticResource MediumGray}" Click="BtnClose_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

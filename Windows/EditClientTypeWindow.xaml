@@ -1,0 +1,37 @@
+﻿<Window x:Class="ServiceCenter.Windows.EditClientTypeWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Тип клиента" Height="250" Width="400"
+        WindowStartupLocation="CenterOwner"
+        Background="{StaticResource White}"
+        ResizeMode="NoResize"
+        WindowStyle="ToolWindow">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock x:Name="TitleTextBlock" Grid.Row="0"
+                   FontSize="18" FontWeight="Bold" 
+                   Foreground="{StaticResource PrimaryRed}"
+                   Margin="0,0,0,20"/>
+
+        <!-- Наименование -->
+        <StackPanel Grid.Row="1">
+            <TextBlock Text="Наименование:" Margin="5"/>
+            <TextBox x:Name="NameBox" Margin="5" Style="{StaticResource TextBoxStyle}"/>
+        </StackPanel>
+
+        <!-- Кнопки -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="5,20,5,5">
+            <Button x:Name="BtnSave" Content="Сохранить" Style="{StaticResource ActionButtonStyle}" 
+                    Width="100" Click="BtnSave_Click"/>
+            <Button x:Name="BtnCancel" Content="Отмена" Style="{StaticResource ActionButtonStyle}" 
+                    Width="100" Background="{StaticResource MediumGray}" Click="BtnCancel_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

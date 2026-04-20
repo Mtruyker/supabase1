@@ -1,0 +1,66 @@
+﻿<Window x:Class="ServiceCenter.Windows.EditOrderStageWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Этап заказа" Height="240" Width="400"
+        WindowStartupLocation="CenterOwner"
+        Background="{StaticResource White}"
+        ResizeMode="NoResize"
+        WindowStyle="ToolWindow">
+
+    <Window.Resources>
+        <Color x:Key="PrimaryRedColor">#C62828</Color>
+        <Color x:Key="SuccessGreenColor">#2E7D32</Color>
+        <Color x:Key="MediumGrayColor">#E0E0E0</Color>
+
+        <SolidColorBrush x:Key="PrimaryRed" Color="{StaticResource PrimaryRedColor}"/>
+        <SolidColorBrush x:Key="SuccessGreen" Color="{StaticResource SuccessGreenColor}"/>
+        <SolidColorBrush x:Key="MediumGray" Color="{StaticResource MediumGrayColor}"/>
+
+        <Style x:Key="TextBoxStyle" TargetType="TextBox">
+            <Setter Property="Height" Value="35"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Padding" Value="8"/>
+            <Setter Property="FontSize" Value="12"/>
+        </Style>
+
+        <Style x:Key="ActionButtonStyle" TargetType="Button">
+            <Setter Property="Height" Value="35"/>
+            <Setter Property="Padding" Value="15,0"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Margin" Value="5"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock x:Name="TitleTextBlock" Grid.Row="0"
+                   FontSize="18" FontWeight="Bold" 
+                   Foreground="{StaticResource PrimaryRed}"
+                   Margin="0,0,0,20"
+                   HorizontalAlignment="Center"/>
+
+        <!-- Наименование -->
+        <StackPanel Grid.Row="1">
+            <TextBlock Text="Наименование этапа:" Margin="5,5,5,0"/>
+            <TextBox x:Name="NameBox" Margin="5" Style="{StaticResource TextBoxStyle}"/>
+        </StackPanel>
+
+        <!-- Кнопки -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="5,20,5,5">
+            <Button x:Name="BtnSave" Content="💾 Сохранить" Style="{StaticResource ActionButtonStyle}" 
+                    Width="120" Background="{StaticResource SuccessGreen}" Click="BtnSave_Click"/>
+            <Button x:Name="BtnCancel" Content="❌ Отмена" Style="{StaticResource ActionButtonStyle}" 
+                    Width="100" Background="{StaticResource MediumGray}" Click="BtnCancel_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

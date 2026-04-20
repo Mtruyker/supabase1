@@ -1,0 +1,85 @@
+﻿<Window x:Class="ServiceCenter.Windows.OrderHistoryWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="История заказа" Height="450" Width="650"
+        WindowStartupLocation="CenterOwner"
+        Background="{StaticResource White}"
+        ResizeMode="NoResize">
+
+    <Window.Resources>
+        <!-- Определение цветов -->
+        <Color x:Key="PrimaryRedColor">#C62828</Color>
+        <Color x:Key="SuccessGreenColor">#2E7D32</Color>
+        <Color x:Key="LightGrayColor">#F5F5F5</Color>
+        <Color x:Key="MediumGrayColor">#E0E0E0</Color>
+        <Color x:Key="DarkGrayColor">#757575</Color>
+        <Color x:Key="WhiteColor">#FFFFFF</Color>
+
+        <!-- Кисти -->
+        <SolidColorBrush x:Key="PrimaryRed" Color="{StaticResource PrimaryRedColor}"/>
+        <SolidColorBrush x:Key="SuccessGreen" Color="{StaticResource SuccessGreenColor}"/>
+        <SolidColorBrush x:Key="LightGray" Color="{StaticResource LightGrayColor}"/>
+        <SolidColorBrush x:Key="MediumGray" Color="{StaticResource MediumGrayColor}"/>
+        <SolidColorBrush x:Key="DarkGray" Color="{StaticResource DarkGrayColor}"/>
+        <SolidColorBrush x:Key="White" Color="{StaticResource WhiteColor}"/>
+
+        <!-- Стиль для DataGrid -->
+        <Style x:Key="DataGridStyle" TargetType="DataGrid">
+            <Setter Property="AutoGenerateColumns" Value="False"/>
+            <Setter Property="IsReadOnly" Value="True"/>
+            <Setter Property="SelectionMode" Value="Single"/>
+            <Setter Property="SelectionUnit" Value="FullRow"/>
+            <Setter Property="GridLinesVisibility" Value="Horizontal"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="BorderBrush" Value="{StaticResource MediumGray}"/>
+            <Setter Property="RowHeight" Value="35"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="AlternatingRowBackground" Value="{StaticResource LightGray}"/>
+            <Setter Property="Background" Value="White"/>
+        </Style>
+
+        <!-- Стиль для заголовка -->
+        <Style x:Key="HeaderStyle" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource PrimaryRed}"/>
+            <Setter Property="FontSize" Value="20"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Margin" Value="0,0,0,15"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <Border Grid.Row="0" Background="{StaticResource LightGray}" 
+                CornerRadius="5" Padding="15" Margin="0,0,0,20">
+            <TextBlock Text="ИСТОРИЯ ИЗМЕНЕНИЙ ЗАКАЗА" 
+                       Style="{StaticResource HeaderStyle}" 
+                       FontSize="18"
+                       HorizontalAlignment="Center"/>
+        </Border>
+
+        <!-- Таблица истории -->
+        <DataGrid x:Name="HistoryGrid" Grid.Row="1" 
+                  Style="{StaticResource DataGridStyle}"
+                  AutoGenerateColumns="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Дата" 
+                                    Binding="{Binding Дата, StringFormat='dd.MM.yyyy HH:mm'}" 
+                                    Width="150"/>
+                <DataGridTextColumn Header="Этап" 
+                                    Binding="{Binding Этап}" 
+                                    Width="150"/>
+                <DataGridTextColumn Header="Пользователь" 
+                                    Binding="{Binding Пользователь}" 
+                                    Width="150"/>
+                <DataGridTextColumn Header="Комментарий" 
+                                    Binding="{Binding Комментарий}" 
+                                    Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>
